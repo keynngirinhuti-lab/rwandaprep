@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NESA End of Year | RwandaPrep Hub</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <meta name="description" content="Access the most complete archive of Rwanda National Exam (NESA) past papers and District Mocks for P6, S3, and S6 candidates. Download marking schemes and practice for success.">
+    <meta name="keywords" content="Rwanda National Exam Past Papers, NESA past papers, District Mocks Rwanda, S6 past papers, S3 exam papers, P6 national exams">
+    
+    <meta property="og:title" content="RwandaPrep Hub | National Exam Archive">
+    <meta property="og:description" content="Free access to NESA past papers and District Mock exams.">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYPQ9ZKWQM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NYPQ9ZKWQM');
+    </script>
+</head>
+<body class="archive-page">
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo" href="index.html">🎓 RwandaPrep<span>Hub</span></a>
+            <div class="search-container">
+                <input type="text" placeholder="Search subjects..." aria-label="Search subjects">
+            </div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb-nav">
+        <div class="container">
+            <a href="index.html">Home</a> &gt; <span>end-of-year</span>
+        </div>
+    </nav>
+
+    <section class="archive-hero">
+        <div class="container">
+            <h1>NESA End of Year Exams</h1>
+            <p>Promotion exams for non-candidate classes.</p>
+        </div>
+    </section>
+
+    <section class="level-switcher-section">
+        <div class="switcher-container">
+            <button type="button" class="level-btn active">Primary (P1-P5)</button>
+            <button type="button" class="level-btn">Ordinary Level (S1-S2)</button>
+            <button type="button" class="level-btn">Advanced Level (S4-S5)</button>
+        </div>
+    </section>
+
+    <!-- Dynamic Container -->
+    <section class="subject-grid-section container" id="end-of-year-content">
+        <!-- Content injected dynamically via end-of-year.js -->
+        
+    </section>
+
+    <!-- Request missing book trigger outside dynamic content if desired -->
+    <div class="request-container">
+        <p>Can't find a specific year?</p>
+        <button type="button" id="openModalBtn" class="btn btn-purple">Request a Missing Paper</button>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; RwandaPrep Hub. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="javascript:void(0)" id="openModalFooter">Request a paper</a> 
+            <a href="district.html">district Exams</a> 
+            <a href="tvet.html">TVET Archives</a> 
+        </div>
+    </footer>
+
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Request or Contribute</h2>
+            <p>Help us grow the RwandaPrep archive!</p>
+            
+            <form action="https://formsubmit.co/keynngirinhuti@gmail.com" method="POST">
+                <input type="text" name="_honey" style="display:none">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://rwandaprep.netlify.app/end-of-year.html?status=success">        
+    
+                <div class="form-group">
+                    <label for="eoy-name">Your Name</label>
+                    <input type="text" id="eoy-name" name="name" placeholder="Enter your name" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="eoy-reason">Reason for Contact</label>
+                    <select id="eoy-reason" name="contact_reason" class="modal-select" required>
+                        <option value="" disabled selected>Select an option...</option>
+                        <option value="Requesting Paper">I am looking for a missing paper</option>
+                        <option value="Sharing Resource">I have a marking guide/paper to share!</option>
+                        <option value="Correction">I found a mistake in a paper</option>
+                    </select>
+                </div>
+    
+                <div class="form-group">
+                    <label for="eoy-subject">Subject & Level</label>
+                    <input type="text" id="eoy-subject" name="subject_level" placeholder="e.g., S3 Biology" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="eoy-year">Specific Year</label>
+                    <input type="text" id="eoy-year" name="year" placeholder="e.g., 2022" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eoy-email">E-mail</label>
+                    <input type="email" id="eoy-email" name="email" placeholder="e.g., yourname@gmail.com" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="eoy-message">Details</label>
+                    <textarea id="eoy-message" name="message" rows="3" placeholder="If sharing a resource, paste a Google Drive link here or just say hi!"></textarea>
+                </div>
+    
+                <button type="submit" class="submit-btn">Send to Archive</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="https://instagram.com/rwandaprep_official/" class="floating-ig" target="_blank" rel="noopener noreferrer" title="Ask for a paper on Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span class="ig-text">Request a paper</span>
+    </a>
+
+    <!-- Script References -->
+    <script type="module" src="scripts/end-of-year.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

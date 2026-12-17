@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>REB Textbooks & Revision Guides | RwandaPrep Hub</title>
+    
+    <meta name="description" content="Download REB-aligned student textbooks, revision guides, summary notes, and TVET modules for Primary, Ordinary Level (S1-S3), and Advanced Level (S4-S6).">
+    
+    <meta name="keywords" content="REB textbooks, Rwanda student books, S6 Revision guides, S3 Physics notes, Primary school textbooks Rwanda, TVET modules PDF">
+    
+    <meta property="og:title" content="RwandaPrep Hub | Textbooks & Revision Guides">
+    <meta property="og:description" content="Free REB core textbooks, revision notes, and study guides for primary and secondary students in Rwanda.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYPQ9ZKWQM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NYPQ9ZKWQM');
+    </script>
+</head>
+<body>
+
+    <!-- ==========================================
+       1. MAIN HEADER & NAVIGATION
+       ========================================== -->
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo" href="index.html">
+                🎓 RwandaPrep<span>Hub</span>
+            </a>
+            <div class="search-container">
+                <input type="text" placeholder="Search textbooks, topics, or subjects..." aria-label="Search">
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb-nav">
+        <a href="index.html">Home</a> &gt; <span>Textbooks & Revision Guides</span>
+    </nav>
+
+    <!-- ==========================================
+       2. HERO SECTION
+       ========================================== -->
+    <section class="archive-hero">
+        <h1>Textbooks & Revision Guides</h1>
+        <p>Access REB-approved core textbooks, concise summary notes, and module guides for Primary, Secondary, and TVET levels.</p>
+    </section>
+
+    <!-- ==========================================
+       3. LEVEL SWITCHER
+       ========================================== -->
+    <section class="level-switcher-section">
+        <div class="switcher-container">
+            <button type="button" class="level-btn active">Advanced Level (S4-S6)</button>
+            <button type="button" class="level-btn">Ordinary Level (S1-S3)</button>
+            <button type="button" class="level-btn">Primary (P1-P6)</button>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       4. BOOKS & GUIDES GRID
+       ========================================== -->
+    <main class="subject-grid-section" id="books-content">
+        <!-- Content injected dynamically via scripts/books.js -->
+    </main>
+
+    <!-- Request missing book trigger outside dynamic content if desired -->
+    <div class="request-container container" style="margin-bottom: 2rem;">
+        <p>Looking for a specific textbook or guide?</p>
+        <button type="button" id="openModalBtn" class="btn btn-purple"> Request It</button>
+    </div>
+
+    <!-- ==========================================
+       5. FOOTER
+       ========================================== -->
+    <footer class="main-footer">
+        <p>&copy; RwandaPrep Hub. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="javascript:void(0)" id="openModalFooter">Request a Book</a> 
+            <a href="national.html">National Exams</a> 
+            <a href="tvet.html">TVET Archives</a> 
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       6. REQUEST MODAL
+       ========================================== -->
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Request or Share a Book</h2>
+            <p>Help us add missing textbooks, modules, or notes for Rwandan students!</p>
+            
+            <form action="https://formsubmit.co/keynngirinhuti@gmail.com" method="POST">
+                <input type="text" name="_honey" style="display:none">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://rwandaprep.netlify.app/books.html?status=success">        
+
+                <div class="form-group">
+                    <label for="book-name">Your Name</label>
+                    <input type="text" id="book-name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-reason">Reason for Contact</label>
+                    <select id="book-reason" name="contact_reason" class="modal-select" required>
+                        <option value="" disabled selected>Select an option...</option>
+                        <option value="Requesting Book">I am looking for a missing textbook or notes</option>
+                        <option value="Sharing Resource">I have a book/PDF to share!</option>
+                        <option value="Correction">I found a broken link</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-subject-level">Book Title & Level</label>
+                    <input type="text" id="book-subject-level" name="subject_level" placeholder="e.g., S6 Biology REB Textbook or P6 SST" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-email">Email Address</label>
+                    <input type="email" id="book-email" name="email" placeholder="e.g., yourname@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-message">Details / Link</label>
+                    <textarea id="book-message" name="message" rows="3" placeholder="If sharing a resource, paste a Google Drive link here or leave a message!"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Instagram Button -->
+    <a href="https://instagram.com/rwandaprep_official/" class="floating-ig" target="_blank" rel="noopener noreferrer" title="Ask for a book on Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span class="ig-text">Request a book</span>
+    </a>
+
+    <!-- Scripts -->
+    <script type="module" src="scripts/books.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
+
