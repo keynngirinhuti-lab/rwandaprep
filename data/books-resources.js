@@ -801,52 +801,308 @@ export const booksResources = [
     }
     ]
   },
-  /*
+ 
   {
     "level": "Ordinary Level (S1-S3)",
     "subjects": [
       {
-        "name": "Physics S3",
-        "badge": "Revision Guide",
-        "keywords": "physics s3 s1 s2 o level ordinary level revision guide notes book mechanics energy electricity heat sound light",
-        "description": "Condensed notes covering mechanics, heat, sound, light, and basic circuits for S3 students.",
+        "name": "Religion and Ethics S1",
+        "keywords": "religion ethics religious education moral values christianity islam s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Religion and Ethics Student Book and Teacher's Guide covering moral values, beliefs, and ethics for S1 students.",
         "papers": [
           {
-            "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1fZYh-_yFXQZ82kNE_M-qc3mraz6KeiPa/view?usp=drive_link" },
-            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1fZYh-_yFXQZ82kNE_M-qc3mraz6KeiPa" }
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11NmvgL6tyFflhVyEUMwbpTMwLMm_W0PD/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11NmvgL6tyFflhVyEUMwbpTMwLMm_W0PD" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/13j7-wIknY6x0Mor8-svDAL_4wpXvZ280/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=13j7-wIknY6x0Mor8-svDAL_4wpXvZ280" }
           }
         ]
       },
       {
-        "name": "Biology S3",
-        "badge": "REB Textbook",
-        "keywords": "bio biology s3 o level ordinary level book textbook reb genetics ecology physiology anatomy",
-        "description": "Comprehensive textbook on human anatomy, plant physiology, genetics, and environmental ecology.",
+        "name": "Physics S1",
+        "keywords": "physics phy science mechanics energy electricity forces light heat measurements s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Physics Student Book and Teacher's Guide covering mechanics, energy, light, and basic circuits for S1 students.",
         "papers": [
           {
-            "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1mel5dutptnk-vUX-KFRYR2naFtvvoMnO/view?usp=drive_link" },
-            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1mel5dutptnk-vUX-KFRYR2naFtvvoMnO" }
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1kRMhYmf7UMEJLgklognIvPAsn_-uVFUv/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1kRMhYmf7UMEJLgklognIvPAsn_-uVFUv" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1cFwgfs2jFGKj7Jh29UX5oNvK7eJzD0mb/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1cFwgfs2jFGKj7Jh29UX5oNvK7eJzD0mb" }
           }
         ]
       },
       {
-        "name": "Mathematics S3",
-        "badge": "Study Guide",
-        "keywords": "math maths mathematics s3 s1 s2 o level ordinary level study guide book arithmetic geometry fractions algebra",
-        "description": "Arithmetic operations, fractions, geometry, and algebraic concepts for S3 students.",
+        "name": "Physical Education and Sports (PES) S1",
+        "keywords": "physical education sport sports pes pe fitness athletics games health s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Physical Education and Sports (PES) Student Book and Teacher's Guide for S1 students.",
         "papers": [
           {
-            "year": "Study Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1p55CDHRtfxqyIZS-7Fe7sjrH1oqetsKl/view?usp=drive_link" },
-            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1p55CDHRtfxqyIZS-7Fe7sjrH1oqetsKl" }
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/15PqC6DlHpbEOC0wVMnBLxQCnIAhS3RQ9/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=15PqC6DlHpbEOC0wVMnBLxQCnIAhS3RQ9" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1y29lDJUkFbSGsS_fkn2mEpDDttpFMTrn/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1y29lDJUkFbSGsS_fkn2mEpDDttpFMTrn" }
+          }
+        ]
+      },
+      {
+        "name": "Music S1",
+        "keywords": "music performing arts rhythm melody notes solfa instruments singing s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Music Student Book and Teacher's Guide covering rhythm, melody, and musical fundamentals for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1GytP81rJ9rOCo-chDGp1Sok1oz2hjCAC/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1GytP81rJ9rOCo-chDGp1Sok1oz2hjCAC" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1w5Fk0Fu_vAeIfvFr76m_Vt0xh0S7kleM/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1w5Fk0Fu_vAeIfvFr76m_Vt0xh0S7kleM" }
+          }
+        ]
+      },
+      {
+        "name": "Kiswahili S1",
+        "keywords": "kiswahili swahili language lugha sarufi fasihi insha s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Kiswahili Student Book and Teacher's Guide covering grammar, reading, and communication for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/12_Y8gz-wn4ooM7uXB9P3FulI78sLgLlX/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=12_Y8gz-wn4ooM7uXB9P3FulI78sLgLlX" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1K-YUtnIkxqB05yZUkmqyVq8EvAT90x-H/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1K-YUtnIkxqB05yZUkmqyVq8EvAT90x-H" }
+          }
+        ]
+      },
+      {
+        "name": "Mathematics S1",
+        "keywords": "math maths mathematics algebra geometry fractions integers equations statistics s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Mathematics Student Book and Teacher's Guide covering sets, integers, algebra, and geometry for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1H38gW_HIAXvYKF8KnkI75iaB7I3fz3xt/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1H38gW_HIAXvYKF8KnkI75iaB7I3fz3xt" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1fC5XXJyn_G34AnOS788JWlZZ0-YjOQu/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1fC5XXJyn_G34AnOS788JWlZZ0-YjOQu" }
+          }
+        ]
+      },
+      {
+        "name": "Kinyarwanda S1",
+        "keywords": "kinyarwanda ikinyarwanda language ururimi ubuvanganzo umuco ikibonezamvugo s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Kinyarwanda Student Book and Teacher's Guide covering language, culture, and literature for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1i3yAWlDiqc9aEWrwEg0DarcRTznuYrPl/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1i3yAWlDiqc9aEWrwEg0DarcRTznuYrPl" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ZC8__tpL9jVBCojYG1ip_yMuiAG1cUgY/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ZC8__tpL9jVBCojYG1ip_yMuiAG1cUgY" }
+          }
+        ]
+      },
+      {
+        "name": "ICT S1",
+        "keywords": "ict it information communication technology computer skills computing ai artificial intelligence s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 ICT Student Book and Teacher's Guide covering computer skills, digital literacy, and AI fundamentals for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1okilDktIeYh2B7Fc9Yqu83fkdU_RlXEd/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1okilDktIeYh2B7Fc9Yqu83fkdU_RlXEd" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Ljl8TEBVRGjJ-LOVwZ_aVMln01S2nYLS/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Ljl8TEBVRGjJ-LOVwZ_aVMln01S2nYLS" }
+          }
+        ]
+      },
+      {
+        "name": "Home Science S1",
+        "keywords": "home science economics nutrition family cooking hygiene clothing s1 senior 1 o level ordinary book textbook reb 2026 2027 sb student book",
+        "description": "Official 2026-2027 Home Science Student Book covering nutrition, hygiene, and family management for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Q6wcIA__S6ktdWgRLlsw0qnggk8hYM4a/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Q6wcIA__S6ktdWgRLlsw0qnggk8hYM4a" }
+          }
+        ]
+      },
+      {
+        "name": "History S1",
+        "keywords": "history citizenship social studies rwanda africa civilization s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 History Student Book and Teacher's Guide covering historical concepts, Rwandan heritage, and citizenship for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/110akywxazEFCR-qRvXDZWnn9zkFkFJHB/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=110akywxazEFCR-qRvXDZWnn9zkFkFJHB" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/14Pc-RAAVfezT_gHoGUb7f066SLBFfY9N/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=14Pc-RAAVfezT_gHoGUb7f066SLBFfY9N" }
+          }
+        ]
+      },
+      {
+        "name": "Geography S1",
+        "keywords": "geography geo environment map earth weather climate landforms s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Geography Student Book and Teacher's Guide covering maps, environment, weather, and earth studies for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1I8rha1PEDR_Cz3n6IgFi2DDEvKbIeHoG/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1I8rha1PEDR_Cz3n6IgFi2DDEvKbIeHoG" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1pR8_viUd46JSKX8kTTcTHuD4uPxaZwq2/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1pR8_viUd46JSKX8kTTcTHuD4uPxaZwq2" }
+          }
+        ]
+      },
+      {
+        "name": "Français S1",
+        "keywords": "french francais language grammaire vocabulaire lecture livre eleve guide enseignant s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Français Student Book and Teacher's Guide covering grammar, vocabulary, and comprehension for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1N1MZEz71_sVL93ko59_7b9G1IPr1XCpM/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1N1MZEz71_sVL93ko59_7b9G1IPr1XCpM" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1aHiqv7huuNooMfMxjnpWZV8z3I_CrFb_/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1aHiqv7huuNooMfMxjnpWZV8z3I_CrFb_" }
+          }
+        ]
+      },
+      {
+        "name": "Fine Arts S1",
+        "keywords": "fine arts art drawing craft design painting sculpture creativity s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Fine Arts Student Book and Teacher's Guide covering drawing, design, and crafts for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1r12JeqlQi5z1yNAsXluG61jx5LI5uqQi/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1r12JeqlQi5z1yNAsXluG61jx5LI5uqQi" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11XeertYi-DguLZJ0jTyI4-4MjJs-LarV/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11XeertYi-DguLZJ0jTyI4-4MjJs-LarV" }
+          }
+        ]
+      },
+      {
+        "name": "Entrepreneurship S1",
+        "keywords": "entre entrepreneurship business plan finance savings money startup s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Entrepreneurship Student Book and Teacher's Guide covering business basics, savings, and planning for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1LO0JCQvynRluRCIaiaQzFqdAHGxEL2dl/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1LO0JCQvynRluRCIaiaQzFqdAHGxEL2dl" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1fUwODnyi0u7p6W_XajVJnheQdG6paoms/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1fUwODnyi0u7p6W_XajVJnheQdG6paoms" }
+          }
+        ]
+      },
+      {
+        "name": "English S1",
+        "keywords": "english eng language grammar reading writing speaking listening vocabulary s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 English Student Book and Teacher's Guide covering grammar, reading, writing, and communication for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1BWuo3QBNly15Bj3WcQuPxU-kFNMIARZL/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1BWuo3QBNly15Bj3WcQuPxU-kFNMIARZL" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1IqSl1KCuZzX0q6I8bSTsCi44qykcTkcl/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1IqSl1KCuZzX0q6I8bSTsCi44qykcTkcl" }
+          }
+        ]
+      },
+      {
+        "name": "Chemistry S1",
+        "keywords": "chem chemistry science matter atoms elements mixtures reactions laboratory s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Chemistry Student Book and Teacher's Guide covering matter, lab safety, mixtures, and reactions for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1zBpxgrowthfo-1C1Qo6D0AId1cAk9E0l/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1zBpxgrowthfo-1C1Qo6D0AId1cAk9E0l" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1U-XOyGt_8V0R3TuHgprSS55f6qrskOJ7/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1U-XOyGt_8V0R3TuHgprSS55f6qrskOJ7" }
+          }
+        ]
+      },
+      {
+        "name": "Biology S1",
+        "keywords": "bio biology life sciences cells plants animals health classification s1 senior 1 o level ordinary book textbook reb 2026 2027 sb student book",
+        "description": "Official 2026-2027 Biology Student Book covering cells, classification, and living organisms for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1iAudK0M5G-jXmHp9y5z_AgbE8gVrce4N/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1iAudK0M5G-jXmHp9y5z_AgbE8gVrce4N" }
+          }
+        ]
+      },
+      {
+        "name": "Agriculture S1",
+        "keywords": "agriculture agric farming crops soil livestock gardening s1 senior 1 o level ordinary book textbook reb 2026 2027 sb tg student book teacher guide",
+        "description": "Official 2026-2027 Agriculture Student Book and Teacher's Guide covering soil, crops, and livestock fundamentals for S1 students.",
+        "papers": [
+          {
+            "year": "Student Book (2026-2027)",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1FbDRL-HRDyhqnZ6Vtyo8TbvPCdWrYCyt/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1FbDRL-HRDyhqnZ6Vtyo8TbvPCdWrYCyt" }
+          },
+          {
+            "year": "Teacher's Guide",
+            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1BRbxiPtpY5ERQ-GCDeqjsxFDFec9nKLz/view?usp=drive_link" },
+            "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1BRbxiPtpY5ERQ-GCDeqjsxFDFec9nKLz" }
           }
         ]
       }
     ]
   },
-   */
   {
     "level": "Primary (P1-P6)",
     "subjects": [

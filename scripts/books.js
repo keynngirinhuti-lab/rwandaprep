@@ -21,7 +21,6 @@ function showBooksContent() {
             <article class="subject-card" data-keywords="${subject.keywords || ""}">
                 <div class="card-header">
                     <h3>${subject.name}</h3>
-                    <span class="badge-mock">${subject.badge}</span>
                 </div>
                 ${subject.description ? `
                     <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
