@@ -514,7 +514,7 @@ a {
 
 .actions {
 	display: flex;
-	flex-wrap: nowrap;
+	flex-wrap: wrap;
 	gap: 8px;
 	justify-content: flex-end;
 	flex-shrink: 0;
