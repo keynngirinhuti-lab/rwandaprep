@@ -59,7 +59,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1PViyiymlW705ip5gJtylp1uGBIsN5uRO/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1PViyiymlW705ip5gJtylp1uGBIsN5uRO" },
@@ -76,7 +76,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1klGQ7_-sMLLvsciWiKRcigpiTDsMQb7O/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1klGQ7_-sMLLvsciWiKRcigpiTDsMQb7O" },
@@ -93,7 +93,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/19oC9YY1jyFLTrSl9TkNdQEuQjrii64yD/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=19oC9YY1jyFLTrSl9TkNdQEuQjrii64yD" },
@@ -127,7 +127,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/15TuatIU1b7cnaftOR4GLBFjxxrAS5eo3/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=15TuatIU1b7cnaftOR4GLBFjxxrAS5eo3" },
@@ -229,7 +229,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1aRrxtrTaFE-lXuphfwIO4imjXZjABX9N/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1aRrxtrTaFE-lXuphfwIO4imjXZjABX9N" },
@@ -246,7 +246,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/18enmiPJ4dKOrQ67zX80VrBhn1OT89krc/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=18enmiPJ4dKOrQ67zX80VrBhn1OT89krc" },
@@ -263,7 +263,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1We4LVjCEiMJlqktuc1u5uZO6BCSxJNcy/view?usp=sharing" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1We4LVjCEiMJlqktuc1u5uZO6BCSxJNcy" }
@@ -279,7 +279,7 @@ export const districtResources = [
     "district": "Nyarugenge",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1ViAJb6v8ZlgGeORicZuQDcEvSmVv7lCO/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1ViAJb6v8ZlgGeORicZuQDcEvSmVv7lCO" },
@@ -296,7 +296,7 @@ export const districtResources = [
     "district": "Rutsiro",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1UD9Yfwz6UxhuSRWShPxLlLQ2P5G55UD8/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1UD9Yfwz6UxhuSRWShPxLlLQ2P5G55UD8" },
@@ -313,7 +313,7 @@ export const districtResources = [
     "district": "Rulindo",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/19q8LkOENO6eAK9lNLH3SovKAQzLzsU1O/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=19q8LkOENO6eAK9lNLH3SovKAQzLzsU1O" },
@@ -330,7 +330,7 @@ export const districtResources = [
     "district": "Ruhango",
     "papers": [
       {
-        "year": "2025 Paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://docs.google.com/document/d/1I-J6SlM47-1RfJ2BGkQP7TJNUSgvIaEx/edit?usp=drive_link&ouid=105826132752313422102&rtpof=true&sd=true" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1I-J6SlM47-1RfJ2BGkQP7TJNUSgvIaEx" },
@@ -347,7 +347,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 Paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1PEMG3jwsVSsaHmRtv_WMgrQzkzLZdCXv/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1PEMG3jwsVSsaHmRtv_WMgrQzkzLZdCXv" },
@@ -364,7 +364,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1syqb2SFeBgwPZH2TXlwelEAD-rLfEZV2/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1syqb2SFeBgwPZH2TXlwelEAD-rLfEZV2" },
@@ -381,7 +381,7 @@ export const districtResources = [
     "district": "Rutsiro",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1FZg4REwCCPRaD2raID4DwHS7q4D_9BoT/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1FZg4REwCCPRaD2raID4DwHS7q4D_9BoT" },
@@ -398,7 +398,7 @@ export const districtResources = [
     "district": "Rulindo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1UpW04ebvh5pIn24ILYP_01kySFRbplRh/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1UpW04ebvh5pIn24ILYP_01kySFRbplRh" },
@@ -415,7 +415,7 @@ export const districtResources = [
     "district": "Ruhango",
     "papers": [
       {
-        "year": "2025 paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://docs.google.com/document/d/1G6ncu2mN_dp2Yx84LUFxceQPTsUZdYfY/edit?usp=drive_link&ouid=105826132752313422102&rtpof=true&sd=true" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1G6ncu2mN_dp2Yx84LUFxceQPTsUZdYfY" },
@@ -432,7 +432,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/1L1mt3FsNQwbLC8ZYCyZm1EKrIIvbx0vu/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1L1mt3FsNQwbLC8ZYCyZm1EKrIIvbx0vu" },
@@ -449,7 +449,7 @@ export const districtResources = [
     "district": "Gasabo",
     "papers": [
       {
-        "year": "2024 paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/15ZgNmR1I-l1muWG9RBWn04ySRLpJmvPp/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=15ZgNmR1I-l1muWG9RBWn04ySRLpJmvPp" },
@@ -466,7 +466,7 @@ export const districtResources = [
     "district": "Kicukiro",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://docs.google.com/document/d/1D8a631a1e_i_b-bmRkezSS1NBCiWRJQg/edit?usp=drive_link&ouid=105826132752313422102&rtpof=true&sd=true" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1D8a631a1e_i_b-bmRkezSS1NBCiWRJQg" },
@@ -483,7 +483,7 @@ export const districtResources = [
     "district": "Rutsiro",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/18lYDuzXzZbUl0uU4gU--9d1iPm8DpCWv/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=18lYDuzXzZbUl0uU4gU--9d1iPm8DpCWv" },
@@ -500,7 +500,7 @@ export const districtResources = [
     "district": "Rulindo",
     "papers": [
       {
-        "year": "2024 Paper",
+        "year": "2024",
         "actions": [
           { "type": "view", "label": "View", "url": "https://docs.google.com/document/d/1OD0f1kXQQ3cwG6HX900KphcF2H4423CI/edit?usp=drive_link&ouid=105826132752313422102&rtpof=true&sd=true" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1OD0f1kXQQ3cwG6HX900KphcF2H4423CI" },
@@ -517,7 +517,7 @@ export const districtResources = [
     "district": "Ruhango",
     "papers": [
       {
-        "year": "2025 Paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://docs.google.com/document/d/1aGi4z7yWsQA5czKtiQlltB19JbxK2t0v/edit?usp=drive_link&ouid=105826132752313422102&rtpof=true&sd=true" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=1aGi4z7yWsQA5czKtiQlltB19JbxK2t0v" },
@@ -534,7 +534,7 @@ export const districtResources = [
     "district": "Rubavu",
     "papers": [
       {
-        "year": "2025 Paper",
+        "year": "2025",
         "actions": [
           { "type": "view", "label": "View", "url": "https://drive.google.com/file/d/13_57SSs2ndUVXh6lBRHVinqFzVOFvxXx/view?usp=drive_link" },
           { "type": "download", "label": "Download", "url": "https://drive.google.com/uc?export=download&confirm=1&id=13_57SSs2ndUVXh6lBRHVinqFzVOFvxXx" },

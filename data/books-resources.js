@@ -11,7 +11,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/16uoaRRho4OOLY_-EkfUQpHONVTQu5jvH/view?usp=sharing" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/16uoaRRho4OOLY_-EkfUQpHONVTQu5jvH/view?usp=sharing" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=16uoaRRho4OOLY_-EkfUQpHONVTQu5jvH" }
           }
         ]
@@ -24,7 +24,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Dex3fB69KjM9TCOWJd1O1aUVQFRYkEBN/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Dex3fB69KjM9TCOWJd1O1aUVQFRYkEBN/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Dex3fB69KjM9TCOWJd1O1aUVQFRYkEBN" }
           }
         ]
@@ -37,7 +37,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1YLQeu6KOrC1UTLcQEpEi41U_oKkeLnf8/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1YLQeu6KOrC1UTLcQEpEi41U_oKkeLnf8/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1YLQeu6KOrC1UTLcQEpEi41U_oKkeLnf8" }
           }
         ]
@@ -50,7 +50,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1k_kkh9fCQmSOfyX1RtbCHG_rr7n8rKG-/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1k_kkh9fCQmSOfyX1RtbCHG_rr7n8rKG-/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1k_kkh9fCQmSOfyX1RtbCHG_rr7n8rKG-" }
           }
         ]
@@ -63,7 +63,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1mnXfK67GXztD1i_A5LI9iWA0vizNLmLv/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1mnXfK67GXztD1i_A5LI9iWA0vizNLmLv/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1mnXfK67GXztD1i_A5LI9iWA0vizNLmLv" }
           }
         ]
@@ -76,7 +76,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ek_JhFCjjZI6aNjdxFhOSy_JNnltdPV7/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ek_JhFCjjZI6aNjdxFhOSy_JNnltdPV7/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ek_JhFCjjZI6aNjdxFhOSy_JNnltdPV7" }
           }
         ]
@@ -89,7 +89,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1RAXKXO-WvtQuTATyLBUjKALceEchp6uD/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1RAXKXO-WvtQuTATyLBUjKALceEchp6uD/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1RAXKXO-WvtQuTATyLBUjKALceEchp6uD" }
           }
         ]
@@ -102,7 +102,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ieJ1aI6DZEnfysv-2svA6xng7OZJ5YI9/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ieJ1aI6DZEnfysv-2svA6xng7OZJ5YI9/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ieJ1aI6DZEnfysv-2svA6xng7OZJ5YI9" }
           }
         ]
@@ -115,7 +115,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1aiZdw_DT3SiKBCFUvblPnP12lUMQz63E/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1aiZdw_DT3SiKBCFUvblPnP12lUMQz63E/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1aiZdw_DT3SiKBCFUvblPnP12lUMQz63E" }
           }
         ]
@@ -128,7 +128,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Yrrp11DuoSzG0TIXkrVv550Vlq4u4LLH/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Yrrp11DuoSzG0TIXkrVv550Vlq4u4LLH/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Yrrp11DuoSzG0TIXkrVv550Vlq4u4LLH" }
           }
         ]
@@ -141,7 +141,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1-UNEudXffF32g4wY1P0hdsmHU0rsGK0_/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1-UNEudXffF32g4wY1P0hdsmHU0rsGK0_/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1-UNEudXffF32g4wY1P0hdsmHU0rsGK0_" }
           }
         ]
@@ -154,7 +154,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1hxBAlVcRsVEh-tFECnv6QVcTKL6HtAjT/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1hxBAlVcRsVEh-tFECnv6QVcTKL6HtAjT/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1hxBAlVcRsVEh-tFECnv6QVcTKL6HtAjT" }
           }
         ]
@@ -167,7 +167,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/19RFGVj7DsP1MlXP97T68QEh3sSzaA6He/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/19RFGVj7DsP1MlXP97T68QEh3sSzaA6He/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=19RFGVj7DsP1MlXP97T68QEh3sSzaA6He" }
           }
         ]
@@ -180,7 +180,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/10UgtLozeRb_T3GmyAHNq4H-J7oX5xK8z/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/10UgtLozeRb_T3GmyAHNq4H-J7oX5xK8z/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=10UgtLozeRb_T3GmyAHNq4H-J7oX5xK8z" }
           }
         ]
@@ -193,7 +193,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1LpOuEvFt7hSpERA6ZqEeg3yVh15dVERk/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1LpOuEvFt7hSpERA6ZqEeg3yVh15dVERk/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1LpOuEvFt7hSpERA6ZqEeg3yVh15dVERk" }
           }
         ]
@@ -206,7 +206,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1uPr6_ddARpYhxsKhat8IZWmsJGLrPln7/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1uPr6_ddARpYhxsKhat8IZWmsJGLrPln7/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1uPr6_ddARpYhxsKhat8IZWmsJGLrPln7" }
           }
         ]
@@ -219,7 +219,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1LI1zPNF19aUMStagJBl83_1Sfk44mTuA/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1LI1zPNF19aUMStagJBl83_1Sfk44mTuA/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1LI1zPNF19aUMStagJBl83_1Sfk44mTuA" }
           }
         ]
@@ -232,7 +232,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1E0GfpOZd1aDEOFs87ySuOuymOpEBa9iH/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1E0GfpOZd1aDEOFs87ySuOuymOpEBa9iH/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1E0GfpOZd1aDEOFs87ySuOuymOpEBa9iH" }
           }
         ]
@@ -245,7 +245,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/17XZPqSR1W3SiKPBhHqBBN5BMvpErJA7k/view?usp=sharing" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/17XZPqSR1W3SiKPBhHqBBN5BMvpErJA7k/view?usp=sharing" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=17XZPqSR1W3SiKPBhHqBBN5BMvpErJA7k" }
           }
         ]
@@ -258,7 +258,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1eKREQCDN-L4E7O74cCmrBOQvlfJ-HXc4/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1eKREQCDN-L4E7O74cCmrBOQvlfJ-HXc4/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1eKREQCDN-L4E7O74cCmrBOQvlfJ-HXc4" }
           }
         ]
@@ -271,7 +271,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1KgHHvG2lhJl008PTri9QRticD8Dxke4e/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1KgHHvG2lhJl008PTri9QRticD8Dxke4e/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1KgHHvG2lhJl008PTri9QRticD8Dxke4e" }
           }
         ]
@@ -284,7 +284,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1losdc5t7rMpdYzvHGxfYwi7B5zZk2Y1j/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1losdc5t7rMpdYzvHGxfYwi7B5zZk2Y1j/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1losdc5t7rMpdYzvHGxfYwi7B5zZk2Y1j" }
           }
         ]
@@ -297,7 +297,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Ie9HsjG_3EUxRT01F2ekdmX6laELFauM/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Ie9HsjG_3EUxRT01F2ekdmX6laELFauM/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Ie9HsjG_3EUxRT01F2ekdmX6laELFauM" }
           }
         ]
@@ -310,7 +310,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1MjEyuSXJVxWBM4-74uZtILc0mW1LTYFi/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1MjEyuSXJVxWBM4-74uZtILc0mW1LTYFi/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1MjEyuSXJVxWBM4-74uZtILc0mW1LTYFi" }
           }
         ]
@@ -323,7 +323,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11OPIvA4nMDfoxtYsk7tVMweb1G7DJYMr/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/11OPIvA4nMDfoxtYsk7tVMweb1G7DJYMr/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11OPIvA4nMDfoxtYsk7tVMweb1G7DJYMr" }
           }
         ]
@@ -336,7 +336,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/18WvSg_ymBQ8EuQ8Wpwm-2vCdeqZ2jp-7/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/18WvSg_ymBQ8EuQ8Wpwm-2vCdeqZ2jp-7/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=18WvSg_ymBQ8EuQ8Wpwm-2vCdeqZ2jp-7" }
           }
         ]
@@ -349,7 +349,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1aG3goQm8AatgmJZ-OUzU6p87c3B5Y01m/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1aG3goQm8AatgmJZ-OUzU6p87c3B5Y01m/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1aG3goQm8AatgmJZ-OUzU6p87c3B5Y01m" }
           }
         ]
@@ -362,7 +362,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1E-AHHPfW1kSkilNz3S1VBoAcEeXeoeT6/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1E-AHHPfW1kSkilNz3S1VBoAcEeXeoeT6/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1E-AHHPfW1kSkilNz3S1VBoAcEeXeoeT6" }
           }
         ]
@@ -375,7 +375,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1JqhxS0Y2jrLbe8-p4UlYJcFv9EzGH_I5/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1JqhxS0Y2jrLbe8-p4UlYJcFv9EzGH_I5/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1JqhxS0Y2jrLbe8-p4UlYJcFv9EzGH_I5" }
           }
         ]
@@ -388,7 +388,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1AEGiTmtCpFMnPSkqwgf0-g1LkTb_JpNB/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1AEGiTmtCpFMnPSkqwgf0-g1LkTb_JpNB/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1AEGiTmtCpFMnPSkqwgf0-g1LkTb_JpNB" }
           }
         ]
@@ -401,7 +401,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Bddki9t51Daok2PsiV5IFrsEFRP1jRQu/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Bddki9t51Daok2PsiV5IFrsEFRP1jRQu/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Bddki9t51Daok2PsiV5IFrsEFRP1jRQu" }
           }
         ]
@@ -414,7 +414,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1k91CxZ7mjOujOUFMz1ZYUMIQZaMJDdz3/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1k91CxZ7mjOujOUFMz1ZYUMIQZaMJDdz3/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1k91CxZ7mjOujOUFMz1ZYUMIQZaMJDdz3" }
           }
         ]
@@ -427,7 +427,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1wiqvh9mDE0hw-Br7rZ9OEz6_4yGLZRRd/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1wiqvh9mDE0hw-Br7rZ9OEz6_4yGLZRRd/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1wiqvh9mDE0hw-Br7rZ9OEz6_4yGLZRRd" }
           }
         ]
@@ -440,7 +440,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ASQ8hdZtP9plT-T9mRu1L0EAhzRsr4DH/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ASQ8hdZtP9plT-T9mRu1L0EAhzRsr4DH/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ASQ8hdZtP9plT-T9mRu1L0EAhzRsr4DH" }
           }
         ]
@@ -453,7 +453,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r/view?usp=sharing" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r/view?usp=sharing" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r" }
           }
         ]
@@ -466,7 +466,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/17JxfU-TBYUSK9dxPtXtciR9kmTGCwB_T/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/17JxfU-TBYUSK9dxPtXtciR9kmTGCwB_T/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=17JxfU-TBYUSK9dxPtXtciR9kmTGCwB_T" }
           }
         ]
@@ -479,7 +479,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1OEasnzs1dJ32XhzFsDmeFB6SmhSE5Hs9/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1OEasnzs1dJ32XhzFsDmeFB6SmhSE5Hs9/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1OEasnzs1dJ32XhzFsDmeFB6SmhSE5Hs9" }
           }
         ]
@@ -492,7 +492,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1rHttdjaRBu1Tv5I8ILlvYL4SepGaOYTf/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1rHttdjaRBu1Tv5I8ILlvYL4SepGaOYTf/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1rHttdjaRBu1Tv5I8ILlvYL4SepGaOYTf" }
           }
         ]
@@ -505,7 +505,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1R2HediekkCghV0gDFQnPQuh7wx0-6PKg/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1R2HediekkCghV0gDFQnPQuh7wx0-6PKg/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1R2HediekkCghV0gDFQnPQuh7wx0-6PKg" }
           }
         ]
@@ -518,7 +518,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1NtNzd0XYnO5JktmPqAKv-TISOS1HzriD/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1NtNzd0XYnO5JktmPqAKv-TISOS1HzriD/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1NtNzd0XYnO5JktmPqAKv-TISOS1HzriD" }
           }
         ]
@@ -531,7 +531,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11Dt9QQmP29W35KQXTYm4DJQC39RUqyod/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/11Dt9QQmP29W35KQXTYm4DJQC39RUqyod/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11Dt9QQmP29W35KQXTYm4DJQC39RUqyod" }
           }
         ]
@@ -544,7 +544,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Ruti-lly2zYCByP3dvDHrwqVtjmKIidk/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Ruti-lly2zYCByP3dvDHrwqVtjmKIidk/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Ruti-lly2zYCByP3dvDHrwqVtjmKIidk" }
           }
         ]
@@ -557,7 +557,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1jfVNIseA0Ap9Wbyc1u5gJjv4Vkfy7_yM/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1jfVNIseA0Ap9Wbyc1u5gJjv4Vkfy7_yM/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1jfVNIseA0Ap9Wbyc1u5gJjv4Vkfy7_yM" }
           }
         ]
@@ -570,7 +570,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Qr-wtRaT5-pNwRxYtByXWP8d-q-0LzVf/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Qr-wtRaT5-pNwRxYtByXWP8d-q-0LzVf/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Qr-wtRaT5-pNwRxYtByXWP8d-q-0LzVf" }
           }
         ]
@@ -583,7 +583,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1omTDDAWqklyk4JO_lbXb5QC68sP3Hc8I/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1omTDDAWqklyk4JO_lbXb5QC68sP3Hc8I/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1omTDDAWqklyk4JO_lbXb5QC68sP3Hc8I" }
           }
         ]
@@ -596,7 +596,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1HoS1bnaVrCF23N3hZHjxZvJP8GP1Ecdk/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1HoS1bnaVrCF23N3hZHjxZvJP8GP1Ecdk/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1HoS1bnaVrCF23N3hZHjxZvJP8GP1Ecdk" }
           }
         ]
@@ -609,7 +609,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1zpTvnNWc37N-IweWQ9G7JftDn5QEofcR/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1zpTvnNWc37N-IweWQ9G7JftDn5QEofcR/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1zpTvnNWc37N-IweWQ9G7JftDn5QEofcR" }
           }
         ]
@@ -622,7 +622,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Jnqaj6BZKvGQiDKYLdImWqWUoRw0lgpG/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Jnqaj6BZKvGQiDKYLdImWqWUoRw0lgpG/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Jnqaj6BZKvGQiDKYLdImWqWUoRw0lgpG" }
           }
         ]
@@ -635,7 +635,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ySYQ_cwfFC0fumkq0vwL8LGiH1q1JKlP/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ySYQ_cwfFC0fumkq0vwL8LGiH1q1JKlP/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ySYQ_cwfFC0fumkq0vwL8LGiH1q1JKlP" }
           }
         ]
@@ -648,7 +648,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1EwWJ359hz2AY2dbuWZQ_z78wbyMUQHLe/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1EwWJ359hz2AY2dbuWZQ_z78wbyMUQHLe/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1EwWJ359hz2AY2dbuWZQ_z78wbyMUQHLe" }
           }
         ]
@@ -661,7 +661,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1xXS3NeIchOOBjJn0AA2ZuGyzbGVAtYna/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1xXS3NeIchOOBjJn0AA2ZuGyzbGVAtYna/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1xXS3NeIchOOBjJn0AA2ZuGyzbGVAtYna" }
           }
         ]
@@ -674,7 +674,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1pRHXo4772LwOoAs3kAhSV7rP1eMP1jsa/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1pRHXo4772LwOoAs3kAhSV7rP1eMP1jsa/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1pRHXo4772LwOoAs3kAhSV7rP1eMP1jsa" }
           }
         ]
@@ -687,7 +687,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1P6QW761n1d-XUyaWSu6rP5m4pI28R2lg/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1P6QW761n1d-XUyaWSu6rP5m4pI28R2lg/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1P6QW761n1d-XUyaWSu6rP5m4pI28R2lg" }
           }
         ]
@@ -701,7 +701,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r/view?usp=sharing" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r/view?usp=sharing" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Blf-hfwF75YRm1iKaDsRrBGdARtBiN2r" }
           }
         ]
@@ -715,7 +715,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1qMLjee-z_kHPmWrIc5R5Av6GAtZ_3lOm/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1qMLjee-z_kHPmWrIc5R5Av6GAtZ_3lOm/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1qMLjee-z_kHPmWrIc5R5Av6GAtZ_3lOm" }
           }
         ]
@@ -728,7 +728,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1DlhY5RIDCYid94bWlnntIY19Ct4tuoNI/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1DlhY5RIDCYid94bWlnntIY19Ct4tuoNI/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1DlhY5RIDCYid94bWlnntIY19Ct4tuoNI" }
           }
         ]
@@ -741,7 +741,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1EgYIA6lRqJUB7Hl43uHax0IgpgUib961/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1EgYIA6lRqJUB7Hl43uHax0IgpgUib961/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1EgYIA6lRqJUB7Hl43uHax0IgpgUib961" }
           }
         ]
@@ -754,7 +754,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1oqWcN4X2xFBwdtBLJeXs9iXY5c3IDpo_/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1oqWcN4X2xFBwdtBLJeXs9iXY5c3IDpo_/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1oqWcN4X2xFBwdtBLJeXs9iXY5c3IDpo_" }
           }
         ]
@@ -768,7 +768,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1-OxM5rmNeuHXLlSp1gjhr3G8bZqkIYVe/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1-OxM5rmNeuHXLlSp1gjhr3G8bZqkIYVe/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1-OxM5rmNeuHXLlSp1gjhr3G8bZqkIYVe" }
           }
         ]
@@ -781,7 +781,7 @@ export const booksResources = [
       "papers": [
         {
           "year": "Student Book",
-          "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/10ZiRYQr3_LaX8WuY6gr2nG5Hk5FAV4pB/view?usp=drive_link" },
+          "view": { "label": "view", "url": "https://drive.google.com/file/d/10ZiRYQr3_LaX8WuY6gr2nG5Hk5FAV4pB/view?usp=drive_link" },
           "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=10ZiRYQr3_LaX8WuY6gr2nG5Hk5FAV4pB" }
         }
       ]
@@ -794,7 +794,7 @@ export const booksResources = [
       "papers": [
         {
           "year": "Student Book",
-          "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1uz-vNA8cZb42sqBb2f4bGqV1d7kn1mgu/view?usp=drive_link" },
+          "view": { "label": "view", "url": "https://drive.google.com/file/d/1uz-vNA8cZb42sqBb2f4bGqV1d7kn1mgu/view?usp=drive_link" },
           "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1uz-vNA8cZb42sqBb2f4bGqV1d7kn1mgu" }
         }
       ]
@@ -812,12 +812,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11NmvgL6tyFflhVyEUMwbpTMwLMm_W0PD/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/11NmvgL6tyFflhVyEUMwbpTMwLMm_W0PD/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11NmvgL6tyFflhVyEUMwbpTMwLMm_W0PD" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/13j7-wIknY6x0Mor8-svDAL_4wpXvZ280/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/13j7-wIknY6x0Mor8-svDAL_4wpXvZ280/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=13j7-wIknY6x0Mor8-svDAL_4wpXvZ280" }
           }
         ]
@@ -829,12 +829,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1kRMhYmf7UMEJLgklognIvPAsn_-uVFUv/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1kRMhYmf7UMEJLgklognIvPAsn_-uVFUv/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1kRMhYmf7UMEJLgklognIvPAsn_-uVFUv" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1cFwgfs2jFGKj7Jh29UX5oNvK7eJzD0mb/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1cFwgfs2jFGKj7Jh29UX5oNvK7eJzD0mb/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1cFwgfs2jFGKj7Jh29UX5oNvK7eJzD0mb" }
           }
         ]
@@ -846,12 +846,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/15PqC6DlHpbEOC0wVMnBLxQCnIAhS3RQ9/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/15PqC6DlHpbEOC0wVMnBLxQCnIAhS3RQ9/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=15PqC6DlHpbEOC0wVMnBLxQCnIAhS3RQ9" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1y29lDJUkFbSGsS_fkn2mEpDDttpFMTrn/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1y29lDJUkFbSGsS_fkn2mEpDDttpFMTrn/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1y29lDJUkFbSGsS_fkn2mEpDDttpFMTrn" }
           }
         ]
@@ -863,12 +863,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1GytP81rJ9rOCo-chDGp1Sok1oz2hjCAC/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1GytP81rJ9rOCo-chDGp1Sok1oz2hjCAC/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1GytP81rJ9rOCo-chDGp1Sok1oz2hjCAC" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1w5Fk0Fu_vAeIfvFr76m_Vt0xh0S7kleM/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1w5Fk0Fu_vAeIfvFr76m_Vt0xh0S7kleM/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1w5Fk0Fu_vAeIfvFr76m_Vt0xh0S7kleM" }
           }
         ]
@@ -880,12 +880,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/12_Y8gz-wn4ooM7uXB9P3FulI78sLgLlX/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/12_Y8gz-wn4ooM7uXB9P3FulI78sLgLlX/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=12_Y8gz-wn4ooM7uXB9P3FulI78sLgLlX" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1K-YUtnIkxqB05yZUkmqyVq8EvAT90x-H/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1K-YUtnIkxqB05yZUkmqyVq8EvAT90x-H/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1K-YUtnIkxqB05yZUkmqyVq8EvAT90x-H" }
           }
         ]
@@ -897,12 +897,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1H38gW_HIAXvYKF8KnkI75iaB7I3fz3xt/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1H38gW_HIAXvYKF8KnkI75iaB7I3fz3xt/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1H38gW_HIAXvYKF8KnkI75iaB7I3fz3xt" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1fC5XXJyn_G34AnOS788JWlZZ0-YjOQu/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1fC5XXJyn_G34AnOS788JWlZZ0-YjOQu/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1fC5XXJyn_G34AnOS788JWlZZ0-YjOQu" }
           }
         ]
@@ -914,12 +914,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1i3yAWlDiqc9aEWrwEg0DarcRTznuYrPl/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1i3yAWlDiqc9aEWrwEg0DarcRTznuYrPl/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1i3yAWlDiqc9aEWrwEg0DarcRTznuYrPl" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ZC8__tpL9jVBCojYG1ip_yMuiAG1cUgY/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ZC8__tpL9jVBCojYG1ip_yMuiAG1cUgY/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ZC8__tpL9jVBCojYG1ip_yMuiAG1cUgY" }
           }
         ]
@@ -931,12 +931,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1okilDktIeYh2B7Fc9Yqu83fkdU_RlXEd/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1okilDktIeYh2B7Fc9Yqu83fkdU_RlXEd/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1okilDktIeYh2B7Fc9Yqu83fkdU_RlXEd" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Ljl8TEBVRGjJ-LOVwZ_aVMln01S2nYLS/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Ljl8TEBVRGjJ-LOVwZ_aVMln01S2nYLS/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Ljl8TEBVRGjJ-LOVwZ_aVMln01S2nYLS" }
           }
         ]
@@ -948,7 +948,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1Q6wcIA__S6ktdWgRLlsw0qnggk8hYM4a/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1Q6wcIA__S6ktdWgRLlsw0qnggk8hYM4a/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1Q6wcIA__S6ktdWgRLlsw0qnggk8hYM4a" }
           }
         ]
@@ -960,12 +960,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/110akywxazEFCR-qRvXDZWnn9zkFkFJHB/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/110akywxazEFCR-qRvXDZWnn9zkFkFJHB/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=110akywxazEFCR-qRvXDZWnn9zkFkFJHB" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/14Pc-RAAVfezT_gHoGUb7f066SLBFfY9N/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/14Pc-RAAVfezT_gHoGUb7f066SLBFfY9N/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=14Pc-RAAVfezT_gHoGUb7f066SLBFfY9N" }
           }
         ]
@@ -977,12 +977,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1I8rha1PEDR_Cz3n6IgFi2DDEvKbIeHoG/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1I8rha1PEDR_Cz3n6IgFi2DDEvKbIeHoG/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1I8rha1PEDR_Cz3n6IgFi2DDEvKbIeHoG" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1pR8_viUd46JSKX8kTTcTHuD4uPxaZwq2/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1pR8_viUd46JSKX8kTTcTHuD4uPxaZwq2/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1pR8_viUd46JSKX8kTTcTHuD4uPxaZwq2" }
           }
         ]
@@ -994,12 +994,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1N1MZEz71_sVL93ko59_7b9G1IPr1XCpM/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1N1MZEz71_sVL93ko59_7b9G1IPr1XCpM/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1N1MZEz71_sVL93ko59_7b9G1IPr1XCpM" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1aHiqv7huuNooMfMxjnpWZV8z3I_CrFb_/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1aHiqv7huuNooMfMxjnpWZV8z3I_CrFb_/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1aHiqv7huuNooMfMxjnpWZV8z3I_CrFb_" }
           }
         ]
@@ -1011,12 +1011,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1r12JeqlQi5z1yNAsXluG61jx5LI5uqQi/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1r12JeqlQi5z1yNAsXluG61jx5LI5uqQi/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1r12JeqlQi5z1yNAsXluG61jx5LI5uqQi" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/11XeertYi-DguLZJ0jTyI4-4MjJs-LarV/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/11XeertYi-DguLZJ0jTyI4-4MjJs-LarV/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=11XeertYi-DguLZJ0jTyI4-4MjJs-LarV" }
           }
         ]
@@ -1028,12 +1028,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1LO0JCQvynRluRCIaiaQzFqdAHGxEL2dl/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1LO0JCQvynRluRCIaiaQzFqdAHGxEL2dl/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1LO0JCQvynRluRCIaiaQzFqdAHGxEL2dl" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1fUwODnyi0u7p6W_XajVJnheQdG6paoms/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1fUwODnyi0u7p6W_XajVJnheQdG6paoms/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1fUwODnyi0u7p6W_XajVJnheQdG6paoms" }
           }
         ]
@@ -1045,12 +1045,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1BWuo3QBNly15Bj3WcQuPxU-kFNMIARZL/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1BWuo3QBNly15Bj3WcQuPxU-kFNMIARZL/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1BWuo3QBNly15Bj3WcQuPxU-kFNMIARZL" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1IqSl1KCuZzX0q6I8bSTsCi44qykcTkcl/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1IqSl1KCuZzX0q6I8bSTsCi44qykcTkcl/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1IqSl1KCuZzX0q6I8bSTsCi44qykcTkcl" }
           }
         ]
@@ -1062,12 +1062,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1zBpxgrowthfo-1C1Qo6D0AId1cAk9E0l/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1zBpxgrowthfo-1C1Qo6D0AId1cAk9E0l/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1zBpxgrowthfo-1C1Qo6D0AId1cAk9E0l" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1U-XOyGt_8V0R3TuHgprSS55f6qrskOJ7/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1U-XOyGt_8V0R3TuHgprSS55f6qrskOJ7/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1U-XOyGt_8V0R3TuHgprSS55f6qrskOJ7" }
           }
         ]
@@ -1079,7 +1079,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1iAudK0M5G-jXmHp9y5z_AgbE8gVrce4N/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1iAudK0M5G-jXmHp9y5z_AgbE8gVrce4N/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1iAudK0M5G-jXmHp9y5z_AgbE8gVrce4N" }
           }
         ]
@@ -1091,12 +1091,12 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book (2026-2027)",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1FbDRL-HRDyhqnZ6Vtyo8TbvPCdWrYCyt/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1FbDRL-HRDyhqnZ6Vtyo8TbvPCdWrYCyt/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1FbDRL-HRDyhqnZ6Vtyo8TbvPCdWrYCyt" }
           },
           {
             "year": "Teacher's Guide",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1BRbxiPtpY5ERQ-GCDeqjsxFDFec9nKLz/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1BRbxiPtpY5ERQ-GCDeqjsxFDFec9nKLz/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1BRbxiPtpY5ERQ-GCDeqjsxFDFec9nKLz" }
           }
         ]
@@ -1114,7 +1114,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1arHZHt5le98imcszFgNpc7e17ufuvFJa/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1arHZHt5le98imcszFgNpc7e17ufuvFJa/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1arHZHt5le98imcszFgNpc7e17ufuvFJa" }
           }
         ]
@@ -1127,7 +1127,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1mteI5XIxo1hZf9TJqbK81eSzU2e44Emp/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1mteI5XIxo1hZf9TJqbK81eSzU2e44Emp/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1mteI5XIxo1hZf9TJqbK81eSzU2e44Emp" }
           }
         ]
@@ -1140,7 +1140,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1j_EnYRVq-4H3yvx1odW7alioI1JGwbxx/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1j_EnYRVq-4H3yvx1odW7alioI1JGwbxx/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1j_EnYRVq-4H3yvx1odW7alioI1JGwbxx" }
           }
         ]
@@ -1153,7 +1153,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1aEnNclzlfM3pYrovWWD7uiV3hwbz-VVl/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1aEnNclzlfM3pYrovWWD7uiV3hwbz-VVl/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1aEnNclzlfM3pYrovWWD7uiV3hwbz-VVl" }
           }
         ]
@@ -1166,7 +1166,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1QIpDSrCUmViY1CpbFPJ0IW8ThLSpsk0Q/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1QIpDSrCUmViY1CpbFPJ0IW8ThLSpsk0Q/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1QIpDSrCUmViY1CpbFPJ0IW8ThLSpsk0Q" }
           }
         ]
@@ -1179,7 +1179,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1iv7J0bN550U69t5O3yDZnm8xxbKfxcns/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1iv7J0bN550U69t5O3yDZnm8xxbKfxcns/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1iv7J0bN550U69t5O3yDZnm8xxbKfxcns" }
           }
         ]
@@ -1192,7 +1192,7 @@ export const booksResources = [
         "papers": [
           {
             "year": "Student Book",
-            "view": { "label": "Read Online", "url": "https://drive.google.com/file/d/1ifGsil5qjJK92wvp7LquS7-BSOvDiI5o/view?usp=drive_link" },
+            "view": { "label": "view", "url": "https://drive.google.com/file/d/1ifGsil5qjJK92wvp7LquS7-BSOvDiI5o/view?usp=drive_link" },
             "download": { "label": "Download", "url": "https://drive.google.com/uc?export=download&id=1ifGsil5qjJK92wvp7LquS7-BSOvDiI5o" }
           }
         ]

@@ -341,7 +341,7 @@ export const endOfYearResources = [
           {
             "year": "2025 paper",
             "view": {
-              "label": "Questions and Answers",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/1pFWaXRpRR_LlTa6g0m8BBmt77DXRnlKa/view?usp=sharing"
             },
             "download": {
@@ -358,7 +358,7 @@ export const endOfYearResources = [
           {
             "year": "2025 paper",
             "view": {
-              "label": "Questions and Answers",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/1d9j3Po7i8wm1Q-NljM5Wyc6L__sKQyIq/view?usp=sharing"
             },
             "download": {
@@ -392,7 +392,7 @@ export const endOfYearResources = [
           {
             "year": "2025 paper",
             "view": {
-              "label": "Questions and Answers",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/1biO2YpTSY4ZhtzWZ0EfbMwT-2fpf8Car/view?usp=sharing"
             },
             "download": {
@@ -426,7 +426,7 @@ export const endOfYearResources = [
           {
             "year": "2025 paper",
             "view": {
-              "label": "Questions and Answers",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/17Vgw0OgxVv53PvxAo2Ugm0f4I5oR9vBB/view?usp=sharing"
             },
             "download": {

@@ -35,7 +35,7 @@ function showEndOfYearContent() {
                                            target="_blank"
                                            rel="noopener noreferrer"
                                            class="download-link view">
-                                            ${paper.view.label}
+                                            ${paper.view.label==="Questions and answers" ? "View Q&A" : paper.view.label}
                                         </a>
                                     ` : ""}
 
