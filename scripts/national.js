@@ -1,4 +1,5 @@
 import { nationalResources } from "../data/national-resources.js";
+import { formatViewLabel, escapeHtml } from "./utils.js";
 
 function getLevelId(level) {
     if (level === "P6") return "p6";
@@ -18,32 +19,35 @@ function showLevelContent() {
         const isDefaultActive = resource.level === "S6";
 
         const subjectsHTML = resource.subjects.map(subject => `
-            <div class="subject-card" data-keywords="${subject.keywords || ""}">
+            <div class="subject-card" data-keywords="${escapeHtml(subject.keywords || "")}">
                 <div class="card-header">
-                    <h3>${subject.name}</h3>
+                    <h3>${escapeHtml(subject.name)}</h3>
                 </div>
 
                 <ul class="paper-list">
                     ${subject.papers.map(paper => `
                         <li>
-                            <span class="year">${paper.year}</span>
+                            <span class="year">${escapeHtml(paper.year)}</span>
 
                             <div class="actions">
                                 ${paper.view ? `
-                                    <a href="${paper.view.url}"
+                                    <a href="${escapeHtml(paper.view.url)}"
                                        target="_blank"
                                        rel="noopener noreferrer"
+                                       aria-label="${escapeHtml(paper.view.label)} (${escapeHtml(subject.name)} ${escapeHtml(paper.year)})"
+                                       title="${escapeHtml(paper.view.label)}"
                                        class="download-link view">
-                                        ${paper.view.label ==="Questions and answers" ? "View Q&A" : paper.view.label}
+                                        ${escapeHtml(formatViewLabel(paper.view.label))}
                                     </a>
                                 ` : ""}
 
                                 ${paper.download ? `
-                                    <a href="${paper.download.url}"
+                                    <a href="${escapeHtml(paper.download.url)}"
                                        target="_blank"
                                        rel="noopener noreferrer"
+                                       aria-label="${escapeHtml(paper.download.label)} (${escapeHtml(subject.name)} ${escapeHtml(paper.year)})"
                                        class="download-link download">
-                                        ${paper.download.label}
+                                        ${escapeHtml(paper.download.label)}
                                     </a>
                                 ` : ""}
                             </div>
@@ -56,7 +60,7 @@ function showLevelContent() {
         htmlContent += `
             <div id="${levelId}-content"
                 class="level-content"
-                style="display: ${isDefaultActive ?'block' :'none'};">
+                style="display: ${isDefaultActive ? "block" : "none"};">
                 <div class="subject-grid">
                     ${subjectsHTML}
                 </div>
@@ -65,7 +69,6 @@ function showLevelContent() {
     });
 
     container.innerHTML = htmlContent;
-
     document.dispatchEvent(new Event("resourcesRendered"));
 }
 

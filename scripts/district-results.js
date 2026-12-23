@@ -1,4 +1,5 @@
 import { districtResources } from "../data/district-resources.js";
+import { formatViewLabel, escapeHtml } from "./utils.js";
 
 const urlParams = new URLSearchParams(window.location.search);
 const distParam = urlParams.get("dist") || "Gasabo";
@@ -29,19 +30,29 @@ function renderDistrictResults() {
 
         if (levelResources.length > 0) {
             contentContainer.innerHTML = levelResources.map(subject => `
-                <div class="subject-card" data-district="${subject.district}" data-keywords="${subject.keywords || ""}">
+                <div class="subject-card" data-district="${escapeHtml(subject.district)}" data-keywords="${escapeHtml(subject.keywords || "")}">
                     <div class="card-header">
-                        <h3>${subject.subject}</h3>
-                        ${subject.badge ? `<span class="badge-dist">${subject.badge}</span>` : ""}
+                        <h3>${escapeHtml(subject.subject)}</h3>
+                        ${subject.badge ? `<span class="badge-dist">${escapeHtml(subject.badge)}</span>` : ""}
                     </div>
                     <ul class="paper-list">
                         ${subject.papers.map(paper => `
                             <li>
-                                <span class="year">${paper.year}</span>
+                                <span class="year">${escapeHtml(paper.year)}</span>
                                 <div class="actions">
-                                    ${(paper.actions || []).map(action => `
-                                        <a href="${action.url}" target="_blank" rel="noopener noreferrer" class="download-link ${action.type}">${action.label}</a>
-                                    `).join("")}
+                                    ${(paper.actions || []).map(action => {
+                                        const displayLabel = action.type === "view"
+                                            ? formatViewLabel(action.label)
+                                            : action.label;
+                                        return `
+                                            <a href="${escapeHtml(action.url)}"
+                                               target="_blank"
+                                               rel="noopener noreferrer"
+                                               aria-label="${escapeHtml(action.label)} (${escapeHtml(subject.subject)} ${escapeHtml(paper.year)})"
+                                               title="${escapeHtml(action.label)}"
+                                               class="download-link ${escapeHtml(action.type)}">${escapeHtml(displayLabel)}</a>
+                                        `;
+                                    }).join("")}
                                 </div>
                             </li>
                         `).join("")}
@@ -52,7 +63,7 @@ function renderDistrictResults() {
             contentContainer.innerHTML = `
                 <div class="district-empty-msg" style="display: block; grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; background: white; border-radius: 12px;">
                     <div style="font-size: 3rem; margin-bottom: 1rem;">📂</div>
-                    <h3>No papers found for ${distParam} in ${lvl.label} yet.</h3>
+                    <h3>No papers found for ${escapeHtml(distParam)} in ${escapeHtml(lvl.label)} yet.</h3>
                     <p>We are currently uploading and verifying marking schemes.</p>
                     <br>
                 </div>
