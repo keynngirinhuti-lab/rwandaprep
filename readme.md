@@ -1,99 +1,37 @@
-# RwandaPrep
-RwandaPrep is a fast and responsive educational website that helps students find and access past examination papers, including national examinations, district-level examinations,REB books,TVET exams, and end-of-year examinations.
+# RwandaPrep Hub
 
-**Live website:** https://rwandaprep.netlify.app/
+RwandaPrep is a free educational resource platform that helps students in Rwanda find exam papers, revision materials, and textbooks in one place.
 
-## The Problem
+**Live website:** https://rwandaprep.netlify.app
 
-As a student, I found it difficult to find examination papers and books in one convenient place.
+## What students can find
 
+- National examination papers for P6, S3, and S6
+- TVET examination resources across different levels and trades
+- REB student textbooks and teacher guides
+- District trial examinations
+- End-of-year and Term III examination papers
 
-Before RwandaPrep, students could encounter several challenges:
+The goal is to make useful learning materials easier for students to discover and access.
 
-* Buying books or syllabuses containing examination papers
-* Asking teachers for papers, which may not always be readily available
-* Searching through the NESA website for national examination papers
-* Manually collecting district-level examination papers
-* Finding end-of-year or Term 3 examination papers
-* Searching through different websites that may have distracting advertisements or poor organization
+## Why it exists
 
-This made finding useful practice material more time-consuming than it needed to be.
+Students often have to search across different sources to find the materials they need. RwandaPrep brings these resources together in a single, student-focused archive.
 
-## The Solution
+## Built with
 
-RwandaPrep organizes examination resources into a simpler interface so students can find papers more easily.
+- HTML
+- CSS
+- JavaScript
 
-The website currently provides access to:
+## Current direction
 
-* National examination papers
-* District-level examination papers
-* End-of-year examination papers
-* Plus Available marking guides
-* REB books
-* TVET Level 5 national examination papers
+RwandaPrep is the foundation for a broader education technology project. The next area of exploration is helping schools organize and share their own learning resources more effectively. That school-facing idea will be developed based on conversations with teachers and school administrators.
 
+## Important note about sources
 
-The resources are organized with links to their respective sources.
+Resources can come from different sources, including official education materials and papers shared by students or schools. Users should check the source and year of each document before relying on it.
 
-## Features
+## Visit the project
 
-* Responsive design
-* Organized examination-paper categories
-* Links to examination resources
-* Simple navigation
-* Mobile-friendly interface
-* Fast access through a web browser
-* folder containing books and papers
-
-## Technologies
-
-* HTML
-* CSS
-* JavaScript
-* Netlify for deployment
-* google analytics
-
-## How I Built It
-
-I used AI tools, including Gemini, to help accelerate parts of the development process.
-
-However, I also worked directly with the code and personally organized and maintained the examination papers and links used by the website.
-
-This project was an important step in learning how to combine coding with solving a real problem.
-
-## What I Learned
-
-RwandaPrep taught me more than just HTML, CSS, and JavaScript.
-
-I learned how to:
-
-* Turn a problem I experienced into a working product
-* Think about the user experience when designing a website
-* Organize information so users can find it more easily
-* Deploy a website for real users
-* Maintain resources and links after launch
-* Think about how users discover and interact with a product
-* how to track users for my site using Google Analytics
-
-Most importantly, I learned that building a website is only one part of solving a problem. Understanding whether people actually use it and how they find it is also important.
-
-## Usage
-
-During S5 Term 3, RwandaPrep reached a peak of **81 users**, according to Google Analytics.
-
-I am continuing to learn from how students use the platform and how resources can be organized more effectively.
-
-## Project Status
-
-RwandaPrep is an ongoing project.
-
-I plan to continue improving the organization, usability, and availability of examination resources based on what I learn from users.
-
-## Links
-
-* **Website:** https://rwandaprep.netlify.app/
-* **Instagram:** rwandaprep_official
-
-## Note
-
-Examination resources and Books are linked from their respective sources. Users should verify the source and the relevance of any examination material before relying on it for study.
+https://rwandaprep.netlify.app
