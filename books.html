@@ -31,7 +31,7 @@
       gtag('config', 'G-NYPQ9ZKWQM');
     </script>
 </head>
-<body>
+<body class="archive-page">
 
     <!-- ==========================================
        1. MAIN HEADER & NAVIGATION
@@ -41,35 +41,49 @@
             <a class="logo" href="index.html">
                 🎓 RwandaPrep<span>Hub</span>
             </a>
-            <div class="search-container">
-                <input type="text" placeholder="Search textbooks, topics, or subjects..." aria-label="Search">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html">National</a>
+                <a href="books.html" aria-current="page">Books &amp; TGs</a>
+                <a href="district.html">Districts</a>
+                <a href="tvet.html">TVET</a>
+                <a href="end-of-year.html">Term III</a>
+            </nav>
         </div>
     </header>
 
     <!-- Breadcrumb Navigation -->
-    <nav class="breadcrumb-nav">
-        <a href="index.html">Home</a> &gt; <span>Textbooks & Revision Guides</span>
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">← Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current">Textbooks &amp; Guides</span>
+        </div>
     </nav>
 
     <!-- ==========================================
        2. HERO SECTION
        ========================================== -->
     <section class="archive-hero">
-        <h1>Textbooks & Revision Guides</h1>
-        <p>Access REB-approved core textbooks, concise summary notes, and module guides for Primary, Secondary, and TVET levels.</p>
+        <div class="container">
+            <h1>Textbooks &amp; Revision Guides</h1>
+            <p>Access REB-approved student books, teacher's guides, and module references for Primary and Secondary levels.</p>
+        </div>
     </section>
 
     <!-- ==========================================
-       3. LEVEL SWITCHER
+       3. FILTER + SEARCH TOOLBAR
        ========================================== -->
-    <section class="level-switcher-section">
+    <div class="archive-toolbar" role="region" aria-label="Filter and search">
         <div class="switcher-container">
+            <span class="toolbar-label">Level:</span>
             <button type="button" class="level-btn active">Advanced Level (S4-S6)</button>
             <button type="button" class="level-btn">Ordinary Level (S1-S3)</button>
             <button type="button" class="level-btn">Primary (P1-P6)</button>
         </div>
-    </section>
+        <div class="toolbar-search">
+            <input type="search" placeholder="Search textbooks, teacher guides, or subjects..." aria-label="Search textbooks and teacher guides">
+        </div>
+    </div>
 
     <!-- ==========================================
        4. BOOKS & GUIDES GRID
@@ -81,7 +95,7 @@
     <!-- Request missing book trigger outside dynamic content if desired -->
     <div class="request-container container" style="margin-bottom: 2rem;">
         <p>Looking for a specific textbook or guide?</p>
-        <button type="button" id="openModalBtn" class="btn btn-purple"> Request It</button>
+        <button type="button" id="openModalBtn" class="btn btn-purple">Request It</button>
     </div>
 
     <!-- ==========================================
@@ -90,9 +104,9 @@
     <footer class="main-footer">
         <p>&copy; RwandaPrep Hub. All rights reserved.</p>
         <div class="footer-links">
-            <a href="javascript:void(0)" id="openModalFooter">Request a Book</a> 
-            <a href="national.html">National Exams</a> 
-            <a href="tvet.html">TVET Archives</a> 
+            <a href="javascript:void(0)" id="openModalFooter">Request a Book</a>
+            <a href="national.html">National Exams</a>
+            <a href="tvet.html">TVET Archives</a>
         </div>
     </footer>
 
@@ -103,7 +117,7 @@
         <div class="modal-content">
             <span class="close-btn">&times;</span>
             <h2>Request or Share a Book</h2>
-            <p>Help us add missing textbooks, modules, or notes for Rwandan students!</p>
+            <p>Help us add missing textbooks, teacher's guides, or notes for Rwandan students!</p>
             
             <form action="https://formsubmit.co/keynngirinhuti@gmail.com" method="POST">
                 <input type="text" name="_honey" style="display:none">
@@ -119,14 +133,14 @@
                     <label for="book-reason">Reason for Contact</label>
                     <select id="book-reason" name="contact_reason" class="modal-select" required>
                         <option value="" disabled selected>Select an option...</option>
-                        <option value="Requesting Book">I am looking for a missing textbook or notes</option>
+                        <option value="Requesting Book">I am looking for a missing textbook or guide</option>
                         <option value="Sharing Resource">I have a book/PDF to share!</option>
                         <option value="Correction">I found a broken link</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="book-subject-level">Book Title & Level</label>
+                    <label for="book-subject-level">Book Title &amp; Level</label>
                     <input type="text" id="book-subject-level" name="subject_level" placeholder="e.g., S6 Biology REB Textbook or P6 SST" required>
                 </div>
 
@@ -160,4 +174,3 @@
     <script src="scripts/main.js"></script>
 </body>
 </html>
-

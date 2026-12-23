@@ -29,15 +29,21 @@
     <header class="main-header">
         <div class="header-container">
             <a class="logo" href="index.html">🎓 RwandaPrep<span>Hub</span></a>
-            <div class="search-container">
-                <input type="text" placeholder="Search subjects..." aria-label="Search subjects">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html">National</a>
+                <a href="books.html">Books &amp; TGs</a>
+                <a href="district.html">Districts</a>
+                <a href="tvet.html">TVET</a>
+                <a href="end-of-year.html" aria-current="page">Term III</a>
+            </nav>
         </div>
     </header>
 
-    <nav class="breadcrumb-nav">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
         <div class="container">
-            <a href="index.html">Home</a> &gt; <span>end-of-year</span>
+            <a href="index.html">← Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current">NESA End of Term III</span>
         </div>
     </nav>
 
@@ -48,18 +54,21 @@
         </div>
     </section>
 
-    <section class="level-switcher-section">
+    <div class="archive-toolbar" role="region" aria-label="Filter and search">
         <div class="switcher-container">
+            <span class="toolbar-label">Level:</span>
             <button type="button" class="level-btn active">Primary (P1-P5)</button>
             <button type="button" class="level-btn">Ordinary Level (S1-S2)</button>
             <button type="button" class="level-btn">Advanced Level (S4-S5)</button>
         </div>
-    </section>
+        <div class="toolbar-search">
+            <input type="search" placeholder="Search subjects..." aria-label="Search subjects">
+        </div>
+    </div>
 
     <!-- Dynamic Container -->
     <section class="subject-grid-section container" id="end-of-year-content">
         <!-- Content injected dynamically via end-of-year.js -->
-        
     </section>
 
     <!-- Request missing book trigger outside dynamic content if desired -->
@@ -71,9 +80,9 @@
     <footer class="main-footer">
         <p>&copy; RwandaPrep Hub. All rights reserved.</p>
         <div class="footer-links">
-            <a href="javascript:void(0)" id="openModalFooter">Request a paper</a> 
-            <a href="district.html">district Exams</a> 
-            <a href="tvet.html">TVET Archives</a> 
+            <a href="javascript:void(0)" id="openModalFooter">Request a paper</a>
+            <a href="district.html">District Exams</a>
+            <a href="tvet.html">TVET Archives</a>
         </div>
     </footer>
 
@@ -104,7 +113,7 @@
                 </div>
     
                 <div class="form-group">
-                    <label for="eoy-subject">Subject & Level</label>
+                    <label for="eoy-subject">Subject &amp; Level</label>
                     <input type="text" id="eoy-subject" name="subject_level" placeholder="e.g., S3 Biology" required>
                 </div>
     

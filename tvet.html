@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TVET Past Papers & Marking Schemes | Rwanda Education Portal</title>
+    <title>TVET Past Papers & Marking Schemes | RwandaPrep Hub</title>
     <!-- Modern Font Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="archive-page">
 
     <!-- ==========================================
        1. MAIN HEADER & NAVIGATION
@@ -20,39 +20,51 @@
     <header class="main-header">
         <div class="header-container">
             <a class="logo" href="index.html">
-                Rwanda<span>Exams</span>
+                🎓 RwandaPrep<span>Hub</span>
             </a>
-            
-            <div class="search-container">
-                <input type="text" placeholder="Search TVET trades, years, subjects..." aria-label="Search TVET papers">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html">National</a>
+                <a href="books.html">Books &amp; TGs</a>
+                <a href="district.html">Districts</a>
+                <a href="tvet.html" aria-current="page">TVET</a>
+                <a href="end-of-year.html">Term III</a>
+            </nav>
         </div>
     </header>
 
     <!-- Breadcrumb Navigation -->
-    <nav class="breadcrumb-nav">
-        <a href="index.html">Home</a> &gt; <span>TVET Technical Exams</span>
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <div class="container">
+            <a href="index.html">← Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current">TVET Technical Exams</span>
+        </div>
     </nav>
 
     <!-- ==========================================
        2. HERO SECTION
        ========================================== -->
     <section class="archive-hero">
-        <h1>TVET & RTB National Examinations</h1>
-        <p>Access official RTB/WDA past papers, practical assessment guidelines, and marking schemes for Level 3 to Level 5.</p>
+        <div class="container">
+            <h1>TVET &amp; RTB National Examinations</h1>
+            <p>Access official RTB/WDA past papers, practical assessment guidelines, and marking schemes for Level 3 to Level 5.</p>
+        </div>
     </section>
 
     <!-- ==========================================
-       3. LEVEL SWITCHER (L3, L4, L5)
+       3. FILTER + SEARCH TOOLBAR (L3, L4, L5)
        ========================================== -->
-    <section class="level-switcher-section">
+    <div class="archive-toolbar" role="region" aria-label="Filter and search">
         <div class="switcher-container">
-            <!-- Hidden keywords ensure main.js level switcher triggers correctly without modifying main.js -->
+            <span class="toolbar-label">Level:</span>
             <button type="button" class="level-btn active">Level 5 (L5) <span style="display:none">Advanced</span></button>
             <button type="button" class="level-btn">Level 4 (L4) <span style="display:none">Ordinary</span></button>
             <button type="button" class="level-btn">Level 3 (L3) <span style="display:none">Primary</span></button>
         </div>
-    </section>
+        <div class="toolbar-search">
+            <input type="search" placeholder="Search TVET trades, years, subjects..." aria-label="Search TVET papers">
+        </div>
+    </div>
 
     <!-- ==========================================
        4. SUBJECT & TRADE GRID (DYNAMICALLY RENDERED)
@@ -123,7 +135,7 @@
     </a>
 
     <footer class="main-footer">
-        <p>&copy; Rwanda Education Portal. All rights reserved.</p>
+        <p>&copy; RwandaPrep Hub. All rights reserved.</p>
         <div class="footer-links">
             <a href="national.html">National Exams</a>
             <a href="district.html">District Mocks</a>
@@ -135,4 +147,4 @@
     <script type="module" src="scripts/tvet.js"></script>
     <script src="scripts/main.js"></script>
 </body>
-</html
+</html>

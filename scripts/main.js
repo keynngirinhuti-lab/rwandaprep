@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
     const searchInput = document.querySelector(".search-container input");
+    const searchToolbarInput = document.querySelector(".toolbar-search input");
     const levelButtons = document.querySelectorAll(".level-btn");
     const gridSection = document.querySelector(".subject-grid-section") || document.querySelector(".district-grid");
 
@@ -630,6 +631,9 @@ document.addEventListener("DOMContentLoaded", () => {
             if (searchInput) {
                 searchInput.value = "";
             }
+            if (searchToolbarInput) {
+                searchToolbarInput.value = "";
+            }
             if (noResultsMsg) {
                 noResultsMsg.style.display = "none";
             }
@@ -639,9 +643,11 @@ document.addEventListener("DOMContentLoaded", () => {
     function runPageInitialState() {
         refreshDynamicElements();
 
-        const incomingQuery = urlParams.get("search") || urlParams.get("subject") || urlParams.get("level");
-        if (searchInput && urlParams.get("search")) {
-            searchInput.value = urlParams.get("search");
+        const incomingSearch = urlParams.get("search");
+        const incomingQuery = incomingSearch || urlParams.get("subject") || urlParams.get("level");
+        if (incomingSearch) {
+            if (searchInput) searchInput.value = incomingSearch;
+            if (searchToolbarInput) searchToolbarInput.value = incomingSearch;
         }
 
         if (incomingQuery) {
@@ -657,19 +663,22 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    if (searchInput) {
-        const pageType = getPageType();
+    const pageType = getPageType();
 
-        searchInput.addEventListener("keydown", e => {
+    [searchInput, searchToolbarInput].filter(Boolean).forEach(input => {
+        input.addEventListener("keydown", e => {
             if (e.key === "Enter") {
                 e.preventDefault();
-                performSearch(searchInput.value, { allowRedirect: true });
+                performSearch(input.value, { allowRedirect: true });
             }
         });
 
         if (pageType !== "home") {
-            searchInput.addEventListener("input", debounce(e => {
+            input.addEventListener("input", debounce(e => {
                 const val = e.target.value;
+                const other = input === searchInput ? searchToolbarInput : searchInput;
+                if (other) other.value = val;
+
                 const parsed = parseQuery(val);
                 const currentFile = getCurrentFileName();
                 if (parsed.page && parsed.page.toLowerCase() !== currentFile && val.trim().length > 3) {
@@ -678,7 +687,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 filterCardsOnPage(val);
             }, 200));
         }
-    }
+    });
 
     function disableEmptyLinks() {
         document.querySelectorAll(".download-link.scheme, .download-link.view, .download-link.download").forEach(link => {

@@ -37,15 +37,21 @@
             <a class="logo" href="index.html">
                 🎓 RwandaPrep<span>Hub</span>
             </a>
-            <div class="search-container">
-                <input type="text" placeholder="Search for a subject (e.g. Physics)..." aria-label="Search for a subject">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html" aria-current="page">National</a>
+                <a href="books.html">Books &amp; TGs</a>
+                <a href="district.html">Districts</a>
+                <a href="tvet.html">TVET</a>
+                <a href="end-of-year.html">Term III</a>
+            </nav>
         </div>
     </header>
 
-    <nav class="breadcrumb-nav">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
         <div class="container">
-            <a href="index.html">Home</a> &gt; <span>National Archive</span>
+            <a href="index.html">← Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current">National Archive</span>
         </div>
     </nav>
 
@@ -56,13 +62,17 @@
         </div>
     </section>
 
-    <section class="level-switcher-section">
+    <div class="archive-toolbar" role="region" aria-label="Filter and search">
         <div class="switcher-container">
+            <span class="toolbar-label">Level:</span>
             <button type="button" class="level-btn">Primary (P6)</button>
             <button type="button" class="level-btn">Ordinary Level (S3)</button>
             <button type="button" class="level-btn active">Advanced Level (S6)</button>
         </div>
-    </section>
+        <div class="toolbar-search">
+            <input type="search" placeholder="Search for a subject (e.g. Physics)..." aria-label="Search for a subject">
+        </div>
+    </div>
 
     <section class="subject-grid-section" id="national-content">
         

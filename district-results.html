@@ -59,15 +59,23 @@
     <header class="main-header">
         <div class="header-container">
             <a class="logo" href="index.html">🎓 RwandaPrep<span>Hub</span></a>
-            <div class="search-container">
-                <input type="text" placeholder="Search subjects in this district..." aria-label="Search subjects in this district">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html">National</a>
+                <a href="books.html">Books &amp; TGs</a>
+                <a href="district.html" aria-current="page">Districts</a>
+                <a href="tvet.html">TVET</a>
+                <a href="end-of-year.html">Term III</a>
+            </nav>
         </div>
     </header>
 
-    <nav class="breadcrumb-nav">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
         <div class="container">
-            <a href="index.html">Home</a> &gt; <a href="district.html">Districts</a> &gt; <span id="breadcrumb-dist">Loading...</span>
+            <a href="index.html">← Home</a>
+            <span class="breadcrumb-sep">/</span>
+            <a href="district.html">Districts</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current" id="breadcrumb-dist">Loading...</span>
         </div>
     </nav>
 
@@ -78,13 +86,17 @@
         </div>
     </section>
 
-    <section class="level-switcher-section">
+    <div class="archive-toolbar" role="region" aria-label="Filter and search">
         <div class="switcher-container">
+            <span class="toolbar-label">Level:</span>
             <button type="button" class="level-btn">Primary (P6)</button>
             <button type="button" class="level-btn">Ordinary Level (S3)</button>
             <button type="button" class="level-btn active">Advanced Level (S6)</button>
         </div>
-    </section>
+        <div class="toolbar-search">
+            <input type="search" placeholder="Search subjects in this district..." aria-label="Search subjects in this district">
+        </div>
+    </div>
 
     <section class="subject-grid-section container">
         
@@ -109,10 +121,9 @@
     <footer class="main-footer">
         <p>&copy; RwandaPrep Hub. All rights reserved.</p>
         <div class="footer-links">
-            <a href="javascript:void(0)" id="openModalFooter">Request a paper</a>  
-            <a href="national.html">National Examination</a> 
-            <a href="tvet.html">TVET Archives</a> 
-            
+            <a href="javascript:void(0)" id="openModalFooter">Request a paper</a>
+            <a href="national.html">National Examination</a>
+            <a href="tvet.html">TVET Archives</a>
         </div>
     </footer>
 
@@ -143,7 +154,7 @@
                 </div>
     
                 <div class="form-group">
-                    <label for="res-subject">Subject & Level</label>
+                    <label for="res-subject">Subject &amp; Level</label>
                     <input type="text" id="res-subject" name="subject_level" placeholder="e.g., S3 Biology" required>
                 </div>
     
