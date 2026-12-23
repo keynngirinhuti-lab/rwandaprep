@@ -1,37 +1,36 @@
 # RwandaPrep Hub
 
-RwandaPrep is a free educational resource platform that helps students in Rwanda find exam papers, revision materials, and textbooks in one place.
+RwandaPrep Hub is a free educational archive that helps students in Rwanda find past examination papers, revision materials, and textbooks in one place.
 
 **Live website:** https://rwandaprep.netlify.app
 
+## The problem
+
+Students often have to piece together prep materials from scattered sources—NESA pages, district collections, school printouts, or ad-heavy sites—making practice harder to organize.
+
 ## What students can find
 
-- National examination papers for P6, S3, and S6
-- TVET examination resources across different levels and trades
+- National examination papers for P6, S3, and S6 (plus available marking guides)
+- TVET examination resources across levels and trades
 - REB student textbooks and teacher guides
 - District trial examinations
-- End-of-year and Term III examination papers
+- End-of-year / Term III examination papers
 
-The goal is to make useful learning materials easier for students to discover and access.
+## Traction & status
 
-## Why it exists
-
-Students often have to search across different sources to find the materials they need. RwandaPrep brings these resources together in a single, student-focused archive.
+RwandaPrep is an ongoing project. Since January 2026, it has recorded **339 active users** and **12k events** on Google Analytics (with a traffic spike around exam season in June)[cite: 24]. Current work focuses on improving organization and usability while exploring how schools can better manage and share their own resources.
 
 ## Built with
 
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS, and JavaScript
+- Netlify (hosting)
+- Google Analytics
 
-## Current direction
+## Source note
 
-RwandaPrep is the foundation for a broader education technology project. The next area of exploration is helping schools organize and share their own learning resources more effectively. That school-facing idea will be developed based on conversations with teachers and school administrators.
+Resources are linked from their respective sources (including materials shared by students or schools). Verify the source, year, and relevance of each paper before relying on it for study.
 
-## Important note about sources
+## Links
 
-Resources can come from different sources, including official education materials and papers shared by students or schools. Users should check the source and year of each document before relying on it.
-
-## Visit the project
-
-https://rwandaprep.netlify.app
+- **Website:** https://rwandaprep.netlify.app
+- **Instagram:** [@rwandaprep_official](https://instagram.com/rwandaprep_official/)
