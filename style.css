@@ -135,6 +135,10 @@ a {
 	transition: var(--transition);
 }
 
+.home-page .search-container input {
+	width: 220px;
+}
+
 .search-container input:focus {
 	outline: none;
 	background-color: var(--white);
@@ -229,11 +233,18 @@ a {
 /* ==========================================================================
    4. PORTAL GRID (HOMEPAGE)
    ========================================================================== */
+.portal-selection {
+	padding: 0 5% 2rem;
+	margin-top: -2.25rem;
+	position: relative;
+	z-index: 10;
+}
+
 .portal-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
 	gap: 24px;
-	max-width: 1100px;
+	max-width: 1120px;
 	margin: 0 auto;
 }
 
@@ -263,6 +274,11 @@ a {
 	filter: grayscale(0.2);
 }
 
+.portal-icon {
+	font-size: 2rem;
+	margin-bottom: 0.5rem;
+}
+
 /* Focus Features */
 .focus-card {
 	border: 2px solid var(--rwanda-yellow);
@@ -278,6 +294,21 @@ a {
 	font-size: 0.68rem;
 	font-weight: 800;
 	letter-spacing: 0.05em;
+	padding: 4px 10px;
+	border-radius: var(--radius-full);
+	text-transform: uppercase;
+}
+
+.meta-badge {
+	position: absolute;
+	top: 15px;
+	right: 15px;
+	background: #f1f5f9;
+	color: var(--text-muted);
+	border: 1px solid var(--border-color);
+	font-size: 0.68rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
 	padding: 4px 10px;
 	border-radius: var(--radius-full);
 	text-transform: uppercase;
@@ -822,6 +853,15 @@ a {
    8. MEDIA QUERIES (RESPONSIVE IMPROVEMENTS)
    ========================================================================== */
 
+/* Medium Screens (960px) */
+@media (max-width: 960px) {
+	.home-page .header-nav {
+		order: 3;
+		width: 100%;
+		justify-content: center;
+	}
+}
+
 /* Tablets and Below (768px) */
 @media (max-width: 768px) {
 	.header-container {
@@ -848,7 +888,8 @@ a {
 		order: 2;
 	}
 
-	.search-container input {
+	.search-container input,
+	.home-page .search-container input {
 		width: 100%;
 	}
 
@@ -858,7 +899,7 @@ a {
 	}
 
 	.portal-selection {
-		margin-top: -1.5rem;
+		margin-top: -1rem;
 	}
 }
 

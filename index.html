@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Rwanda National Exam Past Papers, TVET & NESA District Mocks | RwandaPrep Hub</title>
+    <title>Rwanda National Exam Past Papers, TVET &amp; NESA District Mocks | RwandaPrep Hub</title>
     
     <meta name="description" content="Access official Rwanda National Exam (NESA) past papers, TVET L5 exams, TTC resources, textbooks, and District Mocks for P6, S3, and S6 candidates. Download marking schemes instantly.">
     
@@ -31,16 +31,23 @@
       gtag('config', 'G-NYPQ9ZKWQM');
     </script>
 </head>
-<body>
+<body class="home-page">
 
     <header class="main-header">
         <div class="header-container">
             <a class="logo" href="index.html">
                 🎓 RwandaPrep<span>Hub</span>
             </a>
-            <div class="search-container">
-                <input type="text" placeholder="Search for an exam, trade, or textbook..." aria-label="Search">
-            </div>
+            <nav class="header-nav" aria-label="Primary archives">
+                <a href="national.html">National</a>
+                <a href="tvet.html">TVET</a>
+                <a href="books.html">Books &amp; TGs</a>
+                <a href="district.html">Districts</a>
+                <a href="end-of-year.html">Term III</a>
+            </nav>
+            <form class="search-container" id="homeSearchForm" role="search">
+                <input type="search" id="homeSearchInput" placeholder="Search exams, trades, books..." aria-label="Search for an exam, trade, or textbook">
+            </form>
         </div>
     </header>
 
@@ -55,40 +62,40 @@
         <section class="portal-selection">
             <div class="portal-grid">
                 
-                <a class="portal-card" href="national.html">
-                    <div class="focus-badge">2026 Updates</div>
+                <a class="portal-card" href="national.html" data-keywords="nesa national p6 s3 s6 exams marking">
+                    <span class="focus-badge">National exams</span>
                     <div class="portal-icon">🏛️</div>
                     <h2>National Exams (NE)</h2>
-                    <p>Official P6, S3, & S6 national exam papers. Marking guides being added.</p>
+                    <p>Official P6, S3, &amp; S6 national exam papers. Marking guides added regularly.</p>
                     <span class="btn btn-blue">Enter Archive</span>
                 </a>
 
-                <a class="portal-card" href="tvet.html">
-                    <div class="focus-badge">Updated</div>
+                <a class="portal-card" href="tvet.html" data-keywords="tvet technical l3 l4 l5 trades rtB">
+                    <span class="meta-badge">L3–L5 Trades</span>
                     <div class="portal-icon">🛠️</div>
-                    <h2>TVET & Technical</h2>
+                    <h2>TVET &amp; Technical</h2>
                     <p>Level 3, Level 4, and Level 5 national examination papers across all trades.</p>
                     <span class="btn btn-blue">Enter Archive</span>
                 </a>
 
-                <a class="portal-card" href="books.html">
-                    <div class="focus-badge">2026–2027 + TGs</div>
+                <a class="portal-card focus-card" href="books.html" data-keywords="reb textbooks student books teachers guides tg">
+                    <span class="focus-badge">2026–2027 + TGs</span>
                     <div class="portal-icon">📚</div>
                     <h2>Student Textbooks</h2>
                     <p>REB student books &amp; teacher's guides for all levels.</p>
                     <span class="btn btn-purple">Enter Archive</span>
                 </a>
     
-                <a class="portal-card" href="district.html">
-                    <div class="focus-badge">2025 Mocks</div>
+                <a class="portal-card" href="district.html" data-keywords="district mocks trials gasabo huye s1 s6">
+                    <span class="meta-badge">District Exams</span>
                     <div class="portal-icon">📍</div>
                     <h2>District Exams</h2>
                     <p>Trial exams for S1 through S6 from across Rwanda.</p>
                     <span class="btn btn-green">Enter Archive</span>
                 </a>
     
-                <a class="portal-card" href="end-of-year.html">
-                    <div class="focus-badge">Term III</div>
+                <a class="portal-card" href="end-of-year.html" data-keywords="end of year term 3 promotion p1 s5">
+                    <span class="meta-badge">Term III</span>
                     <div class="portal-icon">📅</div>
                     <h2>NESA End of Term III</h2>
                     <p>Term 3 Promotion Exams for non-candidate classes.</p>
@@ -102,7 +109,7 @@
     <footer class="main-footer">
         <p>&copy; RwandaPrep Hub. All rights reserved.</p>
         <div class="footer-links">
-            <a href="javascript:void(0)" id="openModalFooter">contact us</a>  
+            <a href="javascript:void(0)" id="openModalFooter">Request / Contact</a>  
             <a href="national.html">National Exams</a> 
             <a href="tvet.html">TVET Archives</a> 
             <a href="books.html">REB Books</a> 
@@ -136,7 +143,7 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="idx-subject">Subject & Level</label>
+                    <label for="idx-subject">Subject &amp; Level</label>
                     <input type="text" id="idx-subject" name="subject_level" placeholder="e.g., S3 Biology or L5 Software Dev" required>
                 </div>
 
@@ -168,7 +175,6 @@
         </svg>
         <span class="ig-text">chat with us</span>
     </a>
-
     <script src="scripts/main.js"></script>
 </body>
 </html>
