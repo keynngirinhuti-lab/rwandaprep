@@ -30,7 +30,7 @@ export const tvetResources = [
         "tradeCode": "SPE",
         "moduleCode": "T2-145",
         "badge": "L5",
-        "keywords": "cyber security,Software Programming and Embedded Systems,spe,l5,tvet,T2-145",
+        "keywords": "cybersecurity,cyber security,Software Programming and Embedded Systems,spe,l5,tvet,T2-145",
         "papers": [
           {
             "year": "2025 Paper",

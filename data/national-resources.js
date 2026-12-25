@@ -10,7 +10,7 @@ export const nationalResources = [
     "subjects": [
       {
         "name": "Mathematics",
-        "keywords": "math maths mathematics p6 primary leaving national exam past papers",
+        "keywords": "math maths mathematics p6 primary leaving national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -115,7 +115,7 @@ export const nationalResources = [
       },
       {
         "name": "SET",
-        "keywords": "set science elementary technology p6 primary leaving national exam past papers",
+        "keywords": "set science elementary technology p6 primary leaving national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -221,7 +221,7 @@ export const nationalResources = [
       },
       {
         "name": "Ikinyarwanda",
-        "keywords": "kinyarwanda ikinyarwanda p6 primary leaving national exam past papers",
+        "keywords": "kinyarwanda ikinyarwanda p6 primary leaving national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -326,7 +326,7 @@ export const nationalResources = [
       },
       {
         "name": "Social Studies",
-        "keywords": "sst social studies history geography civics p6 primary leaving national exam past papers",
+        "keywords": "sst social studies civics p6 primary leaving national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -432,7 +432,7 @@ export const nationalResources = [
       },
       {
         "name": "English",
-        "keywords": "english language p6 primary leaving national exam past papers",
+        "keywords": "english language p6 primary leaving national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -544,7 +544,7 @@ export const nationalResources = [
     "subjects": [
       {
         "name": "Mathematics",
-        "keywords": "math maths mathematics s3 o level ordinary  national exam past papers",
+        "keywords": "math maths mathematics s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -649,7 +649,7 @@ export const nationalResources = [
       },
       {
         "name": "physics",
-        "keywords": "physics s3 o level ordinary  national exam past papers",
+        "keywords": "physics s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -754,7 +754,7 @@ export const nationalResources = [
       },
       {
         "name": "Chemistry",
-        "keywords": "chem chemistry s3 o level ordinary  national exam past papers",
+        "keywords": "chem chemistry s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -859,7 +859,7 @@ export const nationalResources = [
       },
       {
         "name": "English",
-        "keywords": "english language s3 o level ordinary  national exam past papers",
+        "keywords": "english language s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -964,7 +964,7 @@ export const nationalResources = [
       },
       {
         "name": "Biology",
-        "keywords": "bio biology s3 o level ordinary  national exam past papers",
+        "keywords": "bio biology s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1069,7 +1069,7 @@ export const nationalResources = [
       },
       {
         "name": "Entrepreneurship",
-        "keywords": "entre entrepreneurship business s3 o level ordinary  national exam past papers",
+        "keywords": "entre entrepreneurship business s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1174,7 +1174,7 @@ export const nationalResources = [
       },
       {
         "name": "Ikinyarwanda",
-        "keywords": "kinyarwanda ikinyarwanda s3 o level ordinary  national exam past papers",
+        "keywords": "kinyarwanda ikinyarwanda s3 o level ordinary  national exam past paper past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1279,7 +1279,7 @@ export const nationalResources = [
       },
       {
         "name": "History of Africa",
-        "keywords": "history africa s3 o level ordinary  national exam past papers",
+        "keywords": "history africa s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1395,7 +1395,7 @@ export const nationalResources = [
       },
       {
         "name": "History of Europe and the rest of the world",
-        "keywords": "history europe world s3 o level ordinary  national exam past papers",
+        "keywords": "history europe world s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1511,7 +1511,7 @@ export const nationalResources = [
       },
       {
         "name": "Physical Geography",
-        "keywords": "geo geography physical geography s3 o level ordinary  national exam past papers",
+        "keywords": "geo geography physical geography s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1627,7 +1627,7 @@ export const nationalResources = [
       },
       {
         "name": "Human and Economics Geography",
-        "keywords": "geo geography human economics s3 o level ordinary  national exam past papers",
+        "keywords": "geo geography human economics s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1748,7 +1748,7 @@ export const nationalResources = [
     "subjects": [
       {
         "name": "Mathematics",
-        "keywords": "math maths mathematics s6 a level advanced  national exam past papers",
+        "keywords": "math maths mathematics s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1865,7 +1865,7 @@ export const nationalResources = [
       },
       {
         "name": "Sub Mathematics",
-        "keywords": "sub math submath subsidiary mathematics s6 a level advanced  national exam past papers",
+        "keywords": "sub math submath subsidiary mathematics s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1882,7 +1882,7 @@ export const nationalResources = [
       },
       {
         "name": "Physics",
-        "keywords": "physics s6 a level advanced  national exam past papers",
+        "keywords": "physics s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1998,7 +1998,7 @@ export const nationalResources = [
       },
       {
         "name": "Practical Physics",
-        "keywords": "practical physics lab s6 a level advanced  national exam past papers",
+        "keywords": "practical physics lab s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2092,7 +2092,7 @@ export const nationalResources = [
       },
       {
         "name": "Computer Science",
-        "keywords": "cs computer science computing s6 a level advanced  national exam past papers",
+        "keywords": "cs computer science computing s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2208,7 +2208,7 @@ export const nationalResources = [
       },
       {
         "name": "Chemistry",
-        "keywords": "chem chemistry s6 a level advanced  national exam past papers",
+        "keywords": "chem chemistry s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2324,7 +2324,7 @@ export const nationalResources = [
       },
       {
         "name": "Practicle Chemistry",
-        "keywords": "practical practicle chem chemistry lab s6 a level advanced  national exam past papers",
+        "keywords": "practical practicle chem chemistry lab s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2430,7 +2430,7 @@ export const nationalResources = [
       },
       {
         "name": "Entrepreneurship",
-        "keywords": "entre entrepreneurship business s6 a level advanced  national exam past papers",
+        "keywords": "entre entrepreneurship business s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2547,7 +2547,7 @@ export const nationalResources = [
       },
       {
         "name": "Biology",
-        "keywords": "bio biology s6 a level advanced  national exam past papers",
+        "keywords": "bio biology s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2663,7 +2663,7 @@ export const nationalResources = [
       },
       {
         "name": "Practical Biology",
-        "keywords": "practical biology bio lab s6 a level advanced  national exam past papers",
+        "keywords": "practical biology bio lab s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2768,7 +2768,7 @@ export const nationalResources = [
       },
       {
         "name": "Economics",
-        "keywords": "econ economics s6 a level advanced  national exam past papers",
+        "keywords": "econ economics s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -2873,7 +2873,7 @@ export const nationalResources = [
       },
       {
         "name": "Applied Economics",
-        "keywords": "applied economics econ s6 a level advanced  national exam past papers",
+        "keywords": "applied economics econ s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2024,
@@ -2945,7 +2945,7 @@ export const nationalResources = [
       },
       {
         "name": "General studies and communication",
-        "keywords": "gs general studies communication skills s6 a level advanced  national exam past papers",
+        "keywords": "gs general studies communication skills s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -3039,7 +3039,7 @@ export const nationalResources = [
       },
       {
         "name": "Physical Geography",
-        "keywords": "geo geography physical geography s6 a level advanced  national exam past papers",
+        "keywords": "geo geography physical geography s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -3156,7 +3156,7 @@ export const nationalResources = [
       },
       {
         "name": "Human and Economics Geography",
-        "keywords": "geo geography human economics s6 a level advanced  national exam past papers",
+        "keywords": "geo geography human economics s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -3273,7 +3273,7 @@ export const nationalResources = [
       },
       {
         "name": "Literature in English",
-        "keywords": "literature english lit s6 a level advanced  national exam past papers",
+        "keywords": "literature english lit s6 a level advanced  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,

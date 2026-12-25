@@ -19,6 +19,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "level 5": "s6-content"
     };
 
+    const LEVEL_TOKENS = new Set([
+        "l1", "l2", "l3", "l4", "l5",
+        "p1", "p2", "p3", "p4", "p5", "p6",
+        "s1", "s2", "s3", "s4", "s5", "s6"
+    ]);
+
     function refreshDynamicElements() {
         levelContents = document.querySelectorAll(".level-content");
         allCards = document.querySelectorAll(".subject-card");
@@ -70,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const PAGES = {
         national: {
             route: "national.html",
-            triggers: ["national", "national exam", "nesa", "past paper", "past papers", "official"]
+            triggers: ["national", "national exam", "ne", "past paper", "past papers", "official"]
         },
         district: {
             route: "district.html",
@@ -79,6 +85,9 @@ document.addEventListener("DOMContentLoaded", () => {
         endofyear: {
             route: "end-of-year.html",
             triggers: [
+                "nesa",
+                "nesa exam",
+                "nesa exams",
                 "end of year",
                 "end-of-year",
                 "nesa end of year",
@@ -103,6 +112,18 @@ document.addEventListener("DOMContentLoaded", () => {
             triggers: ["tvet", "technical vocational", "technical", "vocational", "training", "college", "polytechnic", "rtb", "rtb exams", "rtb past papers", "tvet past papers"]
         }
     };
+
+    const TVET_SUBJECTS = new Set([
+        "tourism",
+        "software engineering",
+        "cyber security",
+        "data structure and algorithms",
+        "technical drawing",
+        "basic drawing",
+        "electrical drawing",
+        "community based tourism and heritage maintenance",
+        "coordinating tour and travel booking"
+    ]);
 
     const DISTRICTS = [
         "gasabo", "kicukiro", "nyarugenge", "bugesera", "gatsibo", "kayonza",
@@ -152,7 +173,13 @@ document.addEventListener("DOMContentLoaded", () => {
         "software": "software engineering",
         "sod": "software engineering",
         "cyber": "cyber security",
-        "security": "cyber security"
+        "cybersecurity": "cyber security",
+        "security": "cyber security",
+        "drawing": "technical drawing",
+        "tor": "tourism",
+        "tourism": "tourism",
+        "tour": "tourism",
+        "travel": "tourism"
     };
 
     const LEVEL_ALIASES = {
@@ -294,25 +321,26 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         if (!result.page && result.subject) {
-            result.page = "national.html";
+            result.page = TVET_SUBJECTS.has(result.subject) ? "tvet.html" : "national.html";
         }
 
         return result;
     }
 
-    function getCurrentFileName() {
-        const file = window.location.pathname.toLowerCase().split("/").pop();
-        return file || "index.html";
+    function getCurrentSlug() {
+        const parts = window.location.pathname.toLowerCase().split("/").filter(Boolean);
+        const last = parts.pop() || "index";
+        return last.replace(/\.html$/, "");
     }
 
     function getPageType() {
-        const file = getCurrentFileName();
-        if (file === "national.html") return "national";
-        if (file === "district.html") return "district";
-        if (file === "district-results.html") return "district-results";
-        if (file === "end-of-year.html") return "endofyear";
-        if (file === "books.html") return "books";
-        if (file === "tvet.html") return "tvet";
+        const slug = getCurrentSlug();
+        if (slug === "national") return "national";
+        if (slug === "district") return "district";
+        if (slug === "district-results") return "district-results";
+        if (slug === "end-of-year") return "endofyear";
+        if (slug === "books") return "books";
+        if (slug === "tvet") return "tvet";
         return "home";
     }
 
@@ -328,6 +356,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const qs = params.toString();
         return qs ? `${dest}?${qs}` : dest;
+    }
+
+    function hasExplicitHomeTarget(parsed) {
+        return Boolean(parsed.page || parsed.district || parsed.level || parsed.subject);
     }
 
     function applyDistrictFilter() {
@@ -367,32 +399,50 @@ document.addEventListener("DOMContentLoaded", () => {
         return false;
     }
 
+    function showHomeSearchHint(message) {
+        const form = document.getElementById("homeSearchForm");
+        if (!form) return;
+
+        let hint = document.getElementById("homeSearchHint");
+        if (!hint) {
+            hint = document.createElement("div");
+            hint.id = "homeSearchHint";
+            hint.style.fontSize = "0.78rem";
+            hint.style.color = "#64748b";
+            hint.style.marginTop = "0.35rem";
+            form.appendChild(hint);
+        }
+        hint.textContent = message;
+    }
+
     function performSearch(query, { allowRedirect = true } = {}) {
         const trimmed = (query || "").trim();
         const pageType = getPageType();
 
         if (!trimmed) {
-            filterCardsOnPage("");
+            if (pageType === "home") {
+                showHomeSearchHint("");
+            } else {
+                filterCardsOnPage("");
+            }
             return;
         }
 
         const parsed = parseQuery(trimmed);
-        const currentFile = getCurrentFileName();
 
-        if (allowRedirect && trimmed.length >= 2) {
-            const targetFile = parsed.page ? parsed.page.toLowerCase() : null;
-
-            if (pageType === "home") {
-                window.location.href = buildTargetUrl(parsed, trimmed);
-                return;
+        // On index.html, only redirect when the user specifies a section, level, district, or subject
+        if (pageType === "home") {
+            if (allowRedirect && trimmed.length >= 2) {
+                if (hasExplicitHomeTarget(parsed)) {
+                    window.location.href = buildTargetUrl(parsed, trimmed);
+                } else {
+                    showHomeSearchHint("Include a section or level (e.g., TVET, Books, National, Term III, District, S6, L5).");
+                }
             }
-
-            if (targetFile && targetFile !== currentFile) {
-                window.location.href = buildTargetUrl(parsed, trimmed);
-                return;
-            }
+            return;
         }
 
+        // On every subpage, stay on the current page and filter its cards directly
         if (parsed.level) {
             selectLevelByLabel(parsed.level);
         }
@@ -491,6 +541,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const parsed = parseQuery(trimmed);
         const tokens = normalize(trimmed).split(" ").filter(t => t.length > 0);
+        const matchTokens = tokens.filter(t => !LEVEL_TOKENS.has(t));
+        const effectiveTokens = matchTokens.length ? matchTokens : tokens;
         const dist = (urlParams.get("dist") || parsed.district || "").toLowerCase();
         let visibleCount = 0;
 
@@ -505,7 +557,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const cardText = normalize(card.innerText || "");
             const searchable = `${cardKeywords} ${cardText}`;
 
-            const matches = tokens.every(t =>
+            const matches = effectiveTokens.every(t =>
                 searchable.includes(t) || isFuzzyMatch(t, searchable)
             );
 
@@ -514,7 +566,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (matches) {
                 visibleCount++;
-                applyTextHighlighting(card, tokens);
+                applyTextHighlighting(card, effectiveTokens);
             }
         });
 
@@ -539,9 +591,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (!levelMatched && levelContents.length) {
             levelContents.forEach(lc => {
-                const hasVisibleCard = Array.from(lc.querySelectorAll(".subject-card")).some(
-                    c => c.style.display !== "none"
-                );
+                const cardsInSection = Array.from(lc.querySelectorAll(".subject-card"));
+                if (!cardsInSection.length) {
+                    lc.style.display = "block";
+                    return;
+                }
+                const hasVisibleCard = cardsInSection.some(c => c.style.display !== "none");
                 lc.style.display = hasVisibleCard ? "block" : "none";
             });
         }
@@ -678,12 +733,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 const val = e.target.value;
                 const other = input === searchInput ? searchToolbarInput : searchInput;
                 if (other) other.value = val;
-
-                const parsed = parseQuery(val);
-                const currentFile = getCurrentFileName();
-                if (parsed.page && parsed.page.toLowerCase() !== currentFile && val.trim().length > 3) {
-                    return;
-                }
                 filterCardsOnPage(val);
             }, 200));
         }
