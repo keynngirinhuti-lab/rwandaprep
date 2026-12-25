@@ -14,7 +14,7 @@ export const tvetResources = [
           {
             "year": "2025 Paper",
             "view": {
-              "label": "Questions and answers",
+              "label": "Questions",
               "url": "https://drive.google.com/file/d/1tSyfSuRE-aDsQNG1KkytQUiX7mCFEWws/view?usp=drive_link"
             },
             "download": {
@@ -35,7 +35,7 @@ export const tvetResources = [
           {
             "year": "2025 Paper",
             "view": {
-              "label": "Questions and answers",
+              "label": "Questions",
               "url": "https://drive.google.com/file/d/1pPBs4h3VV7WFzwaStqQ3_VYmmx2MKtB7/view?usp=drive_link"
             },
             "download": {
