@@ -122,7 +122,10 @@ document.addEventListener("DOMContentLoaded", () => {
         "basic drawing",
         "electrical drawing",
         "community based tourism and heritage maintenance",
-        "coordinating tour and travel booking"
+        "coordinating tour and travel booking",
+        "building construction",
+        "construction technical drawing",
+        "finishing works in building construction"
     ]);
 
     const DISTRICTS = [
@@ -179,7 +182,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "tor": "tourism",
         "tourism": "tourism",
         "tour": "tourism",
-        "travel": "tourism"
+        "travel": "tourism",
+        "bdc": "building construction",
+        "building construction": "building construction",
+        "bdctd301": "construction technical drawing",
+        "construction technical drawing": "construction technical drawing",
+        "finishing works": "finishing works in building construction"
     };
 
     const LEVEL_ALIASES = {

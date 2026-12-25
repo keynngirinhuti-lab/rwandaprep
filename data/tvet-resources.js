@@ -4,6 +4,48 @@ export const tvetResources = [
     "level": "L5",
     "subjects": [
       {
+        "name": "Construction Technical Drawing",
+        "trade": "Building Construction",
+        "tradeCode": "BDC",
+        "moduleCode": "T-021",
+        "badge": "L5",
+        "keywords": "construction technical drawing,technical drawing,drawing,bdc,building construction,bdctd301,l5,tvet",
+        "papers": [
+          {
+            "year": "2025 Paper",
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1tSyfSuRE-aDsQNG1KkytQUiX7mCFEWws/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=1tSyfSuRE-aDsQNG1KkytQUiX7mCFEWws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Finishing Works in Building Construction",
+        "trade": "Building Construction",
+        "tradeCode": "BDC",
+        "moduleCode": "T2-022",
+        "badge": "L5",
+        "keywords": "finishing works,finishing works in building construction,bdc,building construction,l5,tvet",
+        "papers": [
+          {
+            "year": "2025 Paper",
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1pPBs4h3VV7WFzwaStqQ3_VYmmx2MKtB7/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=1pPBs4h3VV7WFzwaStqQ3_VYmmx2MKtB7"
+            }
+          }
+        ]
+      },
+      {
         "name": "Software Engineering",
         "trade": "Software Programming and Embedded Systems",
         "tradeCode": "SPE",
@@ -149,7 +191,7 @@ export const tvetResources = [
             }
           }
         ]
-        
+
       },
       {
         "name": "Applied Chemistry C",
