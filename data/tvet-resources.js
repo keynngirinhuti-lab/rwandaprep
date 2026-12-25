@@ -5,8 +5,11 @@ export const tvetResources = [
     "subjects": [
       {
         "name": "Software Engineering",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-149",
         "badge": "L5",
-        "keywords": "software development,Engineering l5 tvet T2-149",
+        "keywords": "software engineering,software development,sod,Software Programming,Embedded Systems,spe,l5,tvet,T2-149",
         "papers": [
           {
             "year": "2025 Paper",
@@ -23,8 +26,11 @@ export const tvetResources = [
       },
       {
         "name": "Cyber Security",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-145",
         "badge": "L5",
-        "keywords": "cyber security l5 tvet T2-145",
+        "keywords": "cyber security,Software Programming and Embedded Systems,spe,l5,tvet,T2-145",
         "papers": [
           {
             "year": "2025 Paper",
@@ -41,8 +47,11 @@ export const tvetResources = [
       },
       {
         "name": "Data Structure and Algorithms",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-146",
         "badge": "L5",
-        "keywords": "data structure and algorithms l5 tvet T2-146",
+        "keywords": "data structure and algorithms,dsa,Software Programming and Embedded Systems,spe,l5,tvet,T2-146",
         "papers": [
           {
             "year": "2025 Paper",
@@ -59,8 +68,11 @@ export const tvetResources = [
       },
       {
         "name": "Cross platform Mobile Development",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-144",
         "badge": "L5",
-        "keywords": "Cross platform Mobile Development l5 tvet T2-144",
+        "keywords": "cross platform mobile development,mobile app,Software Programming and Embedded Systems,SPE,l5,tvet,T2-144",
         "papers": [
           {
             "year": "2025 Paper",
@@ -77,8 +89,11 @@ export const tvetResources = [
       },
       {
         "name": "Intelligent robotics and embedded systems",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-147",
         "badge": "L5",
-        "keywords": "Intelligent robotics and embedded systems l5 tvet T2-147",
+        "keywords": "intelligent robotics and embedded systems,robotics,iot,Software Programming and Embedded Systems,spe,l5,tvet,T2-147",
         "papers": [
           {
             "year": "2025 Paper",
@@ -94,9 +109,12 @@ export const tvetResources = [
         ]
       },
       {
-        "name": "Restful services and Web3 Application Development",
+        "name": "Restful services web and Web3 Application Development",
+        "trade": "Software Programming and Embedded Systems",
+        "tradeCode": "SPE",
+        "moduleCode": "T2-148",
         "badge": "L5",
-        "keywords": "Restful services and Web3 Application Development l5 tvet T2-148",
+        "keywords": "web development,web,restful services,web3,api,Software Programming and Embedded Systems,spe,l5,tvet,T2-148",
         "papers": [
           {
             "year": "2025 Paper",
@@ -113,8 +131,11 @@ export const tvetResources = [
       },
       {
         "name": "Applied Chemistry A",
+        "trade": "MAT, AUT, PLT, WOT, FOR, AGR, ANH, BDC, FPA, FOP, IND, LSV, LET, PWO, WIR",
+        "tradeCode": "MULTI",
+        "moduleCode": "T2-172",
         "badge": "L5",
-        "keywords": "Applied Chemistry A l5 tvet T2-172",
+        "keywords": "applied chemistry a,chemistry,mat,aut,plt,wot,for,agr,anh,bdc,fpa,fop,ind,lsv,let,pwo,wir,l5,tvet,T2-172",
         "papers": [
           {
             "year": "2025 Paper",
@@ -128,11 +149,15 @@ export const tvetResources = [
             }
           }
         ]
+        
       },
       {
         "name": "Applied Chemistry C",
+        "trade": "Mining Technology",
+        "tradeCode": "MNT",
+        "moduleCode": "T2-174",
         "badge": "L5",
-        "keywords": "Applied Chemistry C l5 tvet T2-174",
+        "keywords": "applied chemistry c,chemistry,mining technology,mining,mnt,l5,tvet,T2-174",
         "papers": [
           {
             "year": "2025 Paper",
@@ -149,13 +174,16 @@ export const tvetResources = [
       },
       {
         "name": "Coordinating Tour and Travel Booking",
+        "trade": "Tourism",
+        "tradeCode": "TOR",
+        "moduleCode": "T2-152",
         "badge": "L5",
-        "keywords": "Coordinating Tour and Travel Bookings l5 tvet T2-152",
+        "keywords": "coordinating tour and travel bookings,tourism,travel,bookings,tor,l5,tvet,T2-152",
         "papers": [
           {
             "year": "2025 Paper",
             "view": {
-              "label": "Questions",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/1F-QKW7_XKSJMc5x0R9wCwO7vwm0tkoim/view?usp=drive_link"
             },
             "download": {
@@ -167,18 +195,105 @@ export const tvetResources = [
       },
       {
         "name": "Community Based Tourism and Heritage Maintenance",
+        "trade": "Tourism",
+        "tradeCode": "TOR",
+        "moduleCode": "T2-151",
         "badge": "L5",
-        "keywords": "Community Based Tourism and Heritage Maintenance l5 tvet T2-151",
+        "keywords": "community based tourism,heritage maintenance,tourism,tor,l5,tvet,T2-151",
         "papers": [
           {
             "year": "2025 Paper",
             "view": {
-              "label": "Questions",
+              "label": "Questions and answers",
               "url": "https://drive.google.com/file/d/1vbJMlmNNu-PFxOSfm0iU9ySSz9pnvyDh/view?usp=drive_link"
             },
             "download": {
               "label": "Download",
               "url": "https://drive.google.com/uc?export=download&id=1vbJMlmNNu-PFxOSfm0iU9ySSz9pnvyDh"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Technical Drawing",
+        "trade": "Carpentry",
+        "tradeCode": "CAP",
+        "moduleCode": "T037",
+        "badge": "L5",
+        "keywords": "drawing,technical drawing,carpentry,wood technology,wood,carp,car,cap,l5,tvet,T037",
+        "papers": [
+          {
+            "year": "2022 Paper",
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1Ri3PwCiszk6hkg64y_VJ1Xx_soqv8y0c/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=1Ri3PwCiszk6hkg64y_VJ1Xx_soqv8y0c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Technical Drawing",
+        "trade": "Tailoring",
+        "tradeCode": "TAL",
+        "moduleCode": "T032",
+        "badge": "L5",
+        "keywords": "drawing,technical drawing,tailoring,apparel,fashion,tal,l5,tvet,T032",
+        "papers": [
+          {
+            "year": "2022 Paper",
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1gw7U-lntS-I-n--Tonjo0CSjp1XjI-aN/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=1gw7U-lntS-I-n--Tonjo0CSjp1XjI-aN"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Basic Drawing",
+        "trade": "Masonry",
+        "tradeCode": "MAS",
+        "moduleCode": "T042",
+        "badge": "L5",
+        "keywords": "drawing,basic drawing,masonry drawing,construction,building,mas,l5,tvet,T042",
+        "papers": [
+          {
+            "year": "2022 Paper",
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1NQ8PX39BuZpbEqgABhQMCZj_cukD7SvZ/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=1NQ8PX39BuZpbEqgABhQMCZj_cukD7SvZ"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Electrical Drawing",
+        "trade": "Industrial Electricity",
+        "tradeCode": "IEL",
+        "moduleCode": "T047",
+        "badge": "L5",
+        "keywords": "drawing,electrical drawing,industrial electricity,electricity,elt,iel,l5,tvet,T047",
+        "papers": [
+          {
+            "year": "2022 Paper",
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/15iSbQq5d_-zikCRtol7gLFWddfjEASJL/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&id=15iSbQq5d_-zikCRtol7gLFWddfjEASJL"
             }
           }
         ]
