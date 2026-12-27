@@ -203,7 +203,7 @@ export const nationalResources = [
             "download": {
               "label": "Download",
               // FIXME: Uses drive.google.com/open?id=...&usp=drive_copy instead of uc?export=download
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1AmCFetMAOaWbK0M-ilXWCuBH_hO3Z95z"
+              "url": ""
             }
           },
           {
@@ -214,7 +214,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1dfH66FwIqumQqcGvyp6c_-3QZIDzrDCs"
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1KVawNuf70RF120N5cHQLSH9Fun_CG1YY"
             }
           }
         ]
@@ -414,7 +414,7 @@ export const nationalResources = [
             "download": {
               "label": "Download",
               // FIXME: Uses drive.google.com/open?id=...&usp=drive_copy instead of uc?export=download
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1AmCFetMAOaWbK0M-ilXWCuBH_hO3Z95z&usp=drive_copy"
+              "url": ""
             }
           },
           {
@@ -498,7 +498,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1O4Se8iPEhsZ6XIc9F6OrXNeHMzoBYKuh"
+              "url": ""
             }
           },
           {
@@ -521,7 +521,7 @@ export const nationalResources = [
             "download": {
               "label": "Download",
               // FIXME: Uses drive.google.com/open?id=...&usp=drive_copy instead of uc?export=download
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1AmCFetMAOaWbK0M-ilXWCuBH_hO3Z95z"
+              "url": ""
             }
           },
           {
@@ -532,7 +532,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1dfH66FwIqumQqcGvyp6c_-3QZIDzrDCs"
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1Eq5OKIsnCIz0RgjpiKzx08TyzaFOJ7F-"
             }
           }
         ]
@@ -648,7 +648,7 @@ export const nationalResources = [
         ]
       },
       {
-        "name": "physics",
+        "name": "Physics",
         "keywords": "physics s3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
@@ -1627,7 +1627,7 @@ export const nationalResources = [
       },
       {
         "name": "Human and Economics Geography",
-        "keywords": "geo geography human economics s3 o level ordinary  national exam past paper past papers",
+        "keywords": "geo geography human  economicss3 o level ordinary  national exam past paper past papers",
         "papers": [
           {
             "year": 2025,
@@ -1887,7 +1887,7 @@ export const nationalResources = [
           {
             "year": 2025,
             "view": {
-              "label": "Question",
+              "label": "Questions",
               "url": "https://drive.google.com/file/d/12LOZ7Mur86ESvU8Uavane6Ch-AeK6JDU/view?usp=drive_link"
             },
             "download": {
@@ -2844,7 +2844,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1xpsc-K-5zEMP8fCfGIpo3FJEU7lCwKCC"
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1atTBWvb8t75weru8Dy01WccwMkxRFw_q"
             }
           },
           {
@@ -3032,7 +3032,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1zKm8gBsOR_a1F7_B9MVdSe7LLWFZiFbp"
             }
           }
         ]
@@ -3116,7 +3116,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": ""
             }
           },
           {
@@ -3138,7 +3138,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": ""
             }
           },
           {
@@ -3349,7 +3349,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": ""
             }
           },
           {
@@ -3360,7 +3360,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": ""
             }
           },
           {
@@ -3371,7 +3371,7 @@ export const nationalResources = [
             },
             "download": {
               "label": "Download",
-              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1fXTEreZ2cuZMgQx5IT0BjQwI-fNWwrJv"
+              "url": ""
             }
           },
           {
@@ -3383,6 +3383,255 @@ export const nationalResources = [
             "download": {
               "label": "Download",
               "url": "https://drive.google.com/uc?export=download&confirm=1&id=1TmwCD9BoG_3bUjJHOP69XROOFCu1p4CV"
+            }
+          }
+        ]
+      },
+      {
+        "name": "French",
+        "keywords": "french francais français s6 a level advanced national exam past paper past papers",
+        "papers": [
+          {
+            "year": 2025,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1Vi0e8asdoztcmymYVC11q_LPc33eBsq_/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1Vi0e8asdoztcmymYVC11q_LPc33eBsq_"
+            }
+          },
+          {
+            "year": 2024,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/138pLBrUHNi1mdB8j7Pz3lhKvL9tmAZkW/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1trU6VEThlx_hBnc2hmouXyCl4tmRhLFP"
+            }
+          },
+          {
+            "year": 2023,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1Vh747AVQWheIVEjVg_a9c0GI6RrMrpMt/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1sZqnFSQ6XfbakL6ud1XyEBV0ENiBxNlh"
+            }
+          },
+          {
+            "year": 2022,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1TjhDoF1IB75lQ2w0N3fgTqXfQiaXb4yA/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1jpVHGdvb7poGWgb9Q4rWXR4vhuPb8528"
+            }
+          },
+          {
+            "year": 2021,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1nlzsVshEdlnmHG_b9gZE3BIIl_nx8ubH/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1PUo2GdzBgKpQBX6NoYXwWLNQJ8-bXPhC"
+            }
+          },
+          {
+            "year": 2019,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1BPVE4k7FK5Cg79ykoLxOg85Dp2_iuv9q/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": ""
+            }
+          },
+          {
+            "year": 2018,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1OJa11fkvKjlZR_n_CP_OWrxadyVqEjQD/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": ""
+            }
+          },
+          {
+            "year": 2017,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/12pP4Hetv6-S7_r9nyRtO-5kV3BGD4pCD/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": ""
+            }
+          },
+          {
+            "year": 2016,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/15GzQCJEVEN5kTqWGIQOHN22yoT9gYWrP/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1OHoCHKReqHuIznPpZMSrJkrO2HrztwI9"
+            }
+          },
+          {
+            "year": 2015,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1sdUMiUNSgdHEzzSWmvjCp4-kM-JLTqAO/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1734jF-yq85pY576inBsRP6TEUP52M8GH"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kiswahili",
+        "keywords": "kiswahili swahili s6 a level advanced national exam past paper past papers",
+        "papers": [
+          {
+            "year": 2025,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/16vTUa-4xWGnjOVOHEDDsnlk2dGJUnnPh/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=16vTUa-4xWGnjOVOHEDDsnlk2dGJUnnPh"
+            }
+          },
+          {
+            "year": 2024,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1DrTNYp0NwICenoPIznjCM9iCyuzsrKTH/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=15Y3iCJ25i3x3cL49R8WnCMGZCr-ouj1y"
+            }
+          },
+          {
+            "year": 2023,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1qWcN_XeK3Yc-UujuZJQgRfd9nAVqJ2yM/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1hwkN3uAU_czwYuAYUHdcrwzidwEkyd5r"
+            }
+          },
+          {
+            "year": 2022,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1kNSxYypOEevbFN0qAeaQUO8nJtj83XPA/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1ca4zbCAjWM8_22IchKmsEEH1Q3oYeKY2"
+            }
+          },
+          {
+            "year": 2019,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1JlCniGYeMYWMr_lSVY7c2_sQkVvLFqgT/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1rNFn_41znkEJbZgUftpGmYULgjjOL9jh"
+            }
+          },
+          {
+            "year": 2018,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1Jr3eztiAVZ6LPPrNb-U3aIgVEdyARZr9/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=10wVH90EwSoSg3XKHkTR_BfGidAAAskhQ"
+            }
+          },
+          {
+            "year": 2017,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1Bw-BeMjHebC3ej8jflaSRV_r7igPkT5i/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1Bw-BeMjHebC3ej8jflaSRV_r7igPkT5i"
+            }
+          },
+          {
+            "year": 2016,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1ccRVYeb1XeIFCIy3e2YYiCESgmfmLI0c/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1EI1khTbLBdlOB07wEuUvlLyzhlloSEp5"
+            }
+          },
+          {
+            "year": 2015,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1CjQkNhw-_vh1g1WmYbvDx8D4birrWs7_/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1bYtLzIui5jaU1U0dFasHhaMh-CUk8MEo"
+            }
+          },
+          {
+            "year": 2014,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1lKez7lQIpRlj8gX_A1fiPZUwPdUXUyvG/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1FvlLhQ8HzTTLRBNDJDWEyWNHIdZZT8is"
+            }
+          }
+        ]
+      },
+      {
+        "name": "English",
+        "keywords": "english language s6 a level advanced national exam past paper past papers",
+        "papers": [
+          {
+            "year": 2025,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1gRR9qw0RAmp1XaVtqy7tWZ47E5sL3jSn/view?usp=sharing"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1gRR9qw0RAmp1XaVtqy7tWZ47E5sL3jSn"
             }
           }
         ]

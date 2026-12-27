@@ -751,7 +751,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const href = (link.getAttribute("href") || "").trim();
             if (!href || href === "#" || /^javascript:/i.test(href)) {
                 link.classList.add("disabled-link");
-                link.innerText = "Soon";
+                link.setAttribute("aria-disabled", "true");
+                link.innerText = "Pending...";
             }
         });
     }
