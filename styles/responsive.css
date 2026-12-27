@@ -68,7 +68,7 @@
 	.subject-grid { grid-template-columns: 1fr; }
 
 	.subject-card {
-		width: 100% !important;
+		width: 100%;
 		padding: 1.25rem;
 	}
 
@@ -104,8 +104,8 @@
 	.main-footer { padding-bottom: 5.5rem; }
 
 	.back-to-top {
-		right: 84px;
-		bottom: 15px;
+		right: 15px;
+		bottom: 70px;
 	}
 }
 
@@ -148,5 +148,8 @@
 		height: 20px;
 	}
 
-	.back-to-top { right: 72px; }
+	.back-to-top {
+		right: 15px;
+		bottom: 76px;
+	}
 }

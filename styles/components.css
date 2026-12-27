@@ -110,15 +110,16 @@
 	color: var(--white);
 }
 
-.download-link.disabled-link {
-	background: #f1f5f9 !important;
-	color: #94a3b8 !important;
-	border: 1px solid var(--border-color) !important;
+.download-link.disabled-link,
+.download-link.disabled-link:hover {
+	background: #f1f5f9;
+	color: #94a3b8;
+	border: 1px solid var(--border-color);
 	cursor: not-allowed;
 	pointer-events: none;
 	opacity: 0.7;
-	box-shadow: none !important;
-	transform: none !important;
+	box-shadow: none;
+	transform: none;
 }
 
 /* Badges */
@@ -134,13 +135,32 @@
 	flex-shrink: 0;
 }
 
+.badge-dist {
+	background: var(--rwanda-green);
+	color: var(--white);
+	font-size: 0.7rem;
+	padding: 3px 8px;
+	border-radius: 4px;
+	text-transform: uppercase;
+	font-weight: 700;
+	margin-left: 10px;
+	display: inline-block;
+}
+
+.search-mark {
+	padding: 0 2px;
+	border-radius: 2px;
+	background: #fef08a;
+	color: inherit;
+}
+
 /* ==========================================================================
    BACK TO TOP & FLOATING INSTAGRAM
    ========================================================================== */
 .back-to-top {
 	position: fixed;
-	bottom: 20px;
-	right: 170px;
+	bottom: 76px;
+	right: 20px;
 	background: var(--primary-blue);
 	color: var(--white);
 	width: 44px;
