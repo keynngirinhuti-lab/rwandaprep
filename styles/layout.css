@@ -46,18 +46,26 @@
 .header-nav a {
 	font-size: 0.85rem;
 	font-weight: 600;
-	color: var(--text-muted);
+	color: var(--primary-blue);
 	padding: 0.4rem 0.75rem;
 	border-radius: var(--radius-full);
+	border-bottom: 2px solid transparent;
 	transition: var(--transition-fast);
 	white-space: nowrap;
 	flex-shrink: 0;
 }
 
 .header-nav a:hover,
-.header-nav a[aria-current="page"] {
-	color: var(--primary-blue);
+.header-nav a:focus-visible {
+	color: var(--primary-hover);
 	background: #f0f9ff;
+	border-bottom-color: var(--primary-blue);
+}
+
+.header-nav a[aria-current="page"] {
+	color: var(--rwanda-green);
+	background: #f0fdf4;
+	border-bottom-color: var(--rwanda-green);
 }
 
 .search-container input {
