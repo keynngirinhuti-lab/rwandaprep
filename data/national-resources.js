@@ -3504,6 +3504,133 @@ export const nationalResources = [
         ]
       },
       {
+        "name": "Ikinyarwanda",
+        "keywords": "kinyarwanda ikinyarwanda s6 a level advanced national exam past paper past papers",
+        "papers": [
+          {
+            "year": 2025,
+            "view": {
+              "label": "Questions",
+              "url": "https://drive.google.com/file/d/1t7JY611331HTlQHazhnMDhc5S8w80_R-/view?usp=drive_link"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1t7JY611331HTlQHazhnMDhc5S8w80_R-"
+            }
+          },
+          {
+            "year": 2024,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1m5VHrYACxeovCNXBPUbyauRWEdsXyams/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=19O7YEkl3ywIfGef9-kFEq3vMezIh30S6"
+            }
+          },
+          {
+            "year": 2023,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/104_qQrr3W5kLH4yWYSeC9N9AIz76-Qr7/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1GAz1o_PvKJIdd9C_8XmHQbblsoIz_F-Q"
+            }
+          },
+          {
+            "year": 2022,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1i2Kwc2uQVXd77bNWB11za4tDp5xz9iP-/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1u0U3XlbeCskdnk460vhFNj_h3rez1SYt"
+            }
+          },
+          {
+            "year": 2021,
+            "view": {
+              "label": "Questions and answers",
+              "url": "hhttps://drive.google.com/file/d/1rzJexmeUISp3L7r7DHvGWLb7o_-6Exzx/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1VCX8mkO9a_EQuLUCx7hL7DIKsZMAMPVQ"
+            }
+          },
+          {
+            "year": 2019,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1wXOnFxnBmJZSCh99If_eAN-2_Tu6kXVJ/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1RE6xN9UJu-f3E_pYX_FEJrlLvsCw87LR"
+            }
+          },
+          {
+            "year": 2018,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/14L5aVY-KKEJVLGZnMQ_ONb9e6N67O6WW/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1ANCfEHi6tfnb_UlV9nKlA-y1audLBnM5"
+            }
+          },
+          {
+            "year": 2017,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1TDj641DeZCB22EFCAMvvDdznYcD-ZV6i/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1ANCfEHi6tfnb_UlV9nKlA-y1audLBnM5"
+            }
+          },
+          {
+            "year": 2016,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1b8tVuF9xZACV5eAtTMoGE86PAcRhITR1/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1S_g3u88-cdinCn1Sgvxqps4G9mcZoYVr"
+            }
+          },
+          {
+            "year": 2015,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1Dj11JFAVFrfNcW4w85C1rgcdnPQargHt/view"
+            },
+            "download": {
+              "label": "Download",
+              "url": "https://drive.google.com/uc?export=download&confirm=1&id=1OMKtLOErAyJW3xbon3VI8Lo21YNc3GtO"
+            }
+          },
+          {
+            "year": 2014,
+            "view": {
+              "label": "Questions and answers",
+              "url": "https://drive.google.com/file/d/1YqSMlmwxDpXpbpc2jhQTd6GgjJPrBLqU/vie"
+            },
+            "download": {
+              "label": "Download",
+              "url": ""
+            }
+          },
+        ]
+      },
+      {
         "name": "Kiswahili",
         "keywords": "kiswahili swahili s6 a level advanced national exam past paper past papers",
         "papers": [
