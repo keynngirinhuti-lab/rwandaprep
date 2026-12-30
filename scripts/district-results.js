@@ -9,6 +9,25 @@ const title = document.getElementById("district-title");
 if (bc) bc.textContent = distParam;
 if (title) title.textContent = `${distParam} District Exams`;
 
+// Each district gets its own title, description and canonical address for Google
+function setDistrictSeo() {
+    const own = districtResources.filter(r => (r.district || "").toLowerCase() === distParam.toLowerCase());
+    if (!own.length) return;
+
+    const name = own[0].district;
+    const levels = [...new Set(own.map(r => r.level))].sort().join(" and ");
+    document.title = `${name} District Mock Exams ${levels} | RwandaPrep Hub`;
+    document.querySelector('meta[name="description"]')?.setAttribute(
+        "content", `Free ${levels} mock exams from ${name} District, Rwanda. View or download by subject.`
+    );
+
+    const canonical = document.createElement("link");
+    canonical.rel = "canonical";
+    canonical.href = `https://rwandaprep.netlify.app/district-results?dist=${encodeURIComponent(name)}`;
+    document.head.appendChild(canonical);
+}
+setDistrictSeo();
+
 function renderDistrictResults() {
     const levels = [
         { id: "p6", label: "Primary (P6)", levelKey: "P6" },
