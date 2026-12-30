@@ -1,5 +1,5 @@
 import { districtResources } from "../data/district-resources.js";
-import { formatViewLabel, escapeHtml } from "./utils.js";
+import { formatViewLabel, escapeHtml, setupYearFilter } from "./utils.js";
 
 const urlParams = new URLSearchParams(window.location.search);
 const distParam = urlParams.get("dist") || "Gasabo";
@@ -71,6 +71,7 @@ function renderDistrictResults() {
         }
     });
 
+    setupYearFilter(document.querySelector(".subject-grid-section"));
     document.dispatchEvent(new Event("resourcesRendered"));
 }
 

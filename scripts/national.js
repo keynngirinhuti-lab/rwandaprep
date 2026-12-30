@@ -1,5 +1,5 @@
 import { nationalResources } from "../data/national-resources.js";
-import { formatViewLabel, escapeHtml } from "./utils.js";
+import { formatViewLabel, escapeHtml, setupYearFilter } from "./utils.js";
 
 function getLevelId(level) {
     if (level === "P6") return "p6";
@@ -20,7 +20,7 @@ function showLevelContent() {
 
         const subjectsHTML = resource.subjects.map(subject => `
             <div class="subject-card" data-keywords="${escapeHtml(subject.keywords || "")}">
-                <div class="card-header">
+                <div class="card-header" data-level="${escapeHtml(resource.level)}">
                     <h3>${escapeHtml(subject.name)}</h3>
                 </div>
 
@@ -69,6 +69,7 @@ function showLevelContent() {
     });
 
     container.innerHTML = htmlContent;
+    setupYearFilter(container);
     document.dispatchEvent(new Event("resourcesRendered"));
 }
 

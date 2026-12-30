@@ -1,5 +1,5 @@
 import { tvetResources } from "../data/tvet-resources.js";
-import { escapeHtml, formatViewLabel } from "./utils.js";
+import { escapeHtml, formatViewLabel, setupYearFilter } from "./utils.js";
 
 function showTvetContent() {
     const container = document.querySelector("#tvet-content");
@@ -79,6 +79,7 @@ function showTvetContent() {
     });
 
     container.innerHTML = htmlContent;
+    setupYearFilter(container);
     document.dispatchEvent(new Event("resourcesRendered"));
 }
 

@@ -258,3 +258,44 @@
 	0% { box-shadow: 0 0 0 8px rgba(250, 210, 1, 0.5), var(--shadow-lg); }
 	100% { box-shadow: 0 0 0 4px rgba(250, 210, 1, 0.15), var(--shadow-md); }
 }
+
+/* Year filter */
+.year-filter {
+	display: flex;
+	align-items: center;
+	gap: 0.35rem;
+}
+
+.year-filter select {
+	width: auto;
+	flex: 1;
+	min-height: 44px;
+}
+
+.year-hidden {
+	display: none !important;
+}
+
+/* Level label on each card, so search results are not confusing */
+.card-header[data-level]::after {
+	content: attr(data-level);
+	background:var(--rwanda-green);
+	color: var(--white);
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-full);
+	padding: 2px 10px;
+	font-size: 0.75rem;
+	font-weight: 700;
+}
+
+/* Lets search results put the selected level first */
+.subject-grid-section {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	width: 100%;
+}
+
+.subject-grid-section .request-container {
+	order: 4;
+}

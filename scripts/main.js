@@ -494,12 +494,25 @@ document.addEventListener("DOMContentLoaded", () => {
                 const regex = new RegExp(`(${escaped})`, "gi");
                 safeText = safeText.replace(
                     regex,
-                    '<mark class="search-match" style="background:#fef08a; padding:0 2px; border-radius:2px;">$1</mark>'
+                    '<mark class="search-match" style="background:#fef08a; border-radius:2px;">$1</mark>'
                 );
             }
         });
 
         heading.innerHTML = safeText;
+    }
+
+    // Search results: show the selected level first, then S6, S3, P6
+    function orderLevels() {
+        const active = document.querySelector(".level-btn.active")?.innerText || "";
+        let first = "s6-content";
+        if (/P6|P1|Primary|L3|Level 3/.test(active)) first = "p6-content";
+        else if (/S3|S1|Ordinary|L4|Level 4/.test(active)) first = "s3-content";
+
+        levelContents.forEach(lc => {
+            const rank = { "s6-content": 1, "s3-content": 2, "p6-content": 3 }[lc.id] || 3;
+            lc.style.order = lc.id === first ? 0 : rank;
+        });
     }
 
     function filterCardsOnPage(query) {
@@ -547,6 +560,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
+        orderLevels();
         const parsed = parseQuery(trimmed);
         const tokens = normalize(trimmed).split(" ").filter(t => t.length > 0);
         const matchTokens = tokens.filter(t => !LEVEL_TOKENS.has(t));
@@ -627,9 +641,12 @@ document.addEventListener("DOMContentLoaded", () => {
         if (subject || rawQuery || year) {
             filterCardsOnPage(rawQuery || subject || year);
 
-            const firstVisibleCard = Array.from(allCards).find(
-                card => card.style.display !== "none"
-            );
+            // First card as seen on screen, not first in the code
+            const firstVisibleCard = Array.from(levelContents.length ? levelContents : [document])
+                .sort((a, b) => (a.style?.order || 0) - (b.style?.order || 0))
+                .filter(lc => lc.style?.display !== "none")
+                .flatMap(lc => Array.from(lc.querySelectorAll(".subject-card")))
+                .find(card => card.style.display !== "none" && !card.classList.contains("year-hidden"));
 
             if (firstVisibleCard) {
                 firstVisibleCard.classList.add("search-highlight");
@@ -756,6 +773,23 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     }
+
+    // Track paper views and downloads in Google Analytics
+    document.addEventListener("click", e => {
+        const link = e.target.closest("a.download-link");
+        if (!link || link.classList.contains("disabled-link") || typeof gtag !== "function") return;
+
+        const subject = link.closest(".subject-card")?.querySelector("h3")?.textContent.trim() || "";
+        const year = link.closest("li")?.querySelector(".year")?.textContent.trim() || "";
+        // Search can show several levels at once, so read the level from the card first
+        const level = link.closest(".subject-card")?.querySelector(".card-header")?.dataset.level
+            || document.querySelector(".level-btn.active")?.innerText.trim() || "";
+
+        gtag("event", link.classList.contains("download") ? "paper_download" : "paper_view", {
+            paper_name: `${subject} ${year}`.trim(),
+            paper_level: level
+        });
+    });
 
     document.addEventListener("resourcesRendered", runPageInitialState);
     runPageInitialState();

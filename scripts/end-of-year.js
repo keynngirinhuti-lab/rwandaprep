@@ -1,5 +1,5 @@
 import { endOfYearResources } from "../data/end-of-year-resources.js";
-import { formatViewLabel, escapeHtml } from "./utils.js";
+import { formatViewLabel, escapeHtml, setupYearFilter } from "./utils.js";
 
 function getLevelId(level) {
     if (level === "P1-P5") return "p6";
@@ -21,7 +21,7 @@ function showEndOfYearContent() {
         const subjectsHTML = resource.subjects.length > 0 && resource.subjects[0].name !== "P6"
             ? resource.subjects.map(subject => `
                 <div class="subject-card" data-keywords="${escapeHtml(subject.keywords || "")}">
-                    <div class="card-header">
+                    <div class="card-header" data-level="${escapeHtml(subject.name.match(/\b[PS][1-6]\b/)?.[0] || resource.level)}">
                         <h3>${escapeHtml(subject.name)}</h3>
                     </div>
 
@@ -78,6 +78,7 @@ function showEndOfYearContent() {
     });
 
     container.innerHTML = htmlContent;
+    setupYearFilter(container);
     document.dispatchEvent(new Event("resourcesRendered"));
 }
 
